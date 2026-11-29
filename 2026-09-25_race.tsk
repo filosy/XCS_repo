@@ -1,0 +1,38 @@
+<Task type="RT">
+  <Point type="Start">
+    <Waypoint id="1" name="FE Ippodromo" altitude="9">
+      <Location longitude="11.61333" latitude="44.82695"/>
+    </Waypoint>
+    <ObservationZone type="Line" length="8000"/>
+  </Point>
+  <Point type="Turn">
+    <Waypoint id="2" name="Conselice." altitude="3">
+      <Location longitude="11.83333" latitude="44.51112"/>
+    </Waypoint>
+    <ObservationZone type="Cylinder" radius="500"/>
+  </Point>
+  <Point type="Turn">
+    <Waypoint id="3" name="Este" altitude="13">
+      <Location longitude="11.65667" latitude="45.2275"/>
+    </Waypoint>
+    <ObservationZone type="Cylinder" radius="500"/>
+  </Point>
+  <Point type="Turn">
+    <Waypoint id="4" name="Mirandola" altitude="24">
+      <Location longitude="11.06667" latitude="44.88805"/>
+    </Waypoint>
+    <ObservationZone type="Cylinder" radius="500"/>
+  </Point>
+  <Point type="Turn">
+    <Waypoint id="5" name="Coronella" altitude="9">
+      <Location longitude="11.52083" latitude="44.80112"/>
+    </Waypoint>
+    <ObservationZone type="Cylinder" radius="500"/>
+  </Point>
+  <Point type="Finish">
+    <Waypoint id="6" name="FE Esagono" altitude="5">
+      <Location longitude="11.61195" latitude="44.8075"/>
+    </Waypoint>
+    <ObservationZone type="Line" length="2000"/>
+  </Point>
+</Task>
