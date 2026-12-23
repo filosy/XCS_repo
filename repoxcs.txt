@@ -33,9 +33,3 @@ uri=https://raw.githubusercontent.com/filosy/XCS_repo/refs/heads/main/LANDING_20
 type=waypont
 description=File CVAO
 update=2026-07-20
-
-name:LANDING_20.7.2026.cup
-uri=https://github.com/filosy/XCS_repo/blob/main/LANDING_20.7.2026.cup
-type=waypont
-description=File CVAO
-update=2026-07-20
