@@ -18,18 +18,20 @@ update=2025-09-20
 
 name=Rieti26_TP.cup
 uri=https://www.soaringspot.com/en_gb/download-contest-file/5254-42030
-type=waypont
+type=waypoint
 description=File gara rieti CCR 2026
 update=2026-08-10
 
 name=Points_2026.cup
 uri=https://raw.githubusercontent.com/filosy/XCS_repo/refs/heads/main/Points_2026.cup
-type=waypont
+type=waypoint
 description=File ghetti 2026
 update=2026-08-10
 
 name:LANDING_20.7.2026.cup
 uri=https://raw.githubusercontent.com/filosy/XCS_repo/refs/heads/main/LANDING_20.7.2026.cup
-type=waypont
+type=waypoint
 description=File CVAO
 update=2026-07-20
+
+
