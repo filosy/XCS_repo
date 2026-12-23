@@ -1,0 +1,484 @@
+name,code,country,lat,lon,elev,style,rwdir,rwlen,rwwidth,freq,desc,userdata,pics
+"aisevica",aisevica,,4556.550N,01342.217E,65.0m,3,300,200.0m,25.0m,,"30/13 campo corto  e ondulato ma prato stabile. Fosso all-inizio entrata a 0. Alternative con linea elettrica solo direzione 03 attenzione alle coltivazioni.  (vedi mappa)",,"N091E013_Aisevica_AREA000.png;N091E013_Ajsevica_Pano.jpg;N091E013_Aisevica_B_SudOvest.jpg"
+"aisevica2",aisevca2,,4556.233N,01342.550E,61.0m,3,30,400.0m,40.0m,,"-/03 attenzione alle linee elettriche e verificare stato colture",,"N091E013_Aisevica_AREA.png"
+"Carre",Carre,,4544.517N,01126.983E,180.0m,3,40,200.0m,,,"Campo aeromodelli",,
+"foderlach",foderach,,4636.300N,01358.033E,526.0m,3,0,300.0m,,,"0/- DA VERIFICARE: in leggera salita - perarrivi da sud a felkirkner con temporali",,
+"Piovene",XPiovene,,4544.983N,01126.367E,236.0m,3,225,300.0m,,,"Atterare verso sud/ovest",,"IMG5EF3.jpg;IMGD03C.jpg;IMG177A.jpg"
+"Radensdorf",radenrf",,4632.717N,01346.367E,575.0m,3,180,250.0m,100.0m,,"18/36  BUONO conca con diversi appezzamenti in leggera salita  dal centro verso  E, N e S da scegliere in base alla fienagione. ELETTRODOTTO alto lato Nord",,
+"Valdobbiadene",Xvaldene,,4553.367N,01156.983E,160.0m,3,260,360.0m,,,"26/- EMERGENZA: entrata obbligata da E. attenzione alberi testata E. vento al traverso",,"IMG9CEF.jpg"
+"Wolfsberg",LOKW,,4649.067N,01449.533E,445.0m,2,10,700.0m,,"122.505","ATTENZIONE 2018 CAMBIO FREQUENZA, A SUD DEL PAESE ",,"IMG65CA.jpg"
+"Aigen civ-Mil",LOXA,AT,4732.267N,01408.333E,640.0m,2,60,800.0m,,"118.005","06/24 Aigen alianti 130.000 (civ.) tower 118.00",,
+"Aschau Zillertal",ASCHA2,AT,4716.050N,01153.917E,558.0m,3,180,300.0m,,,"da verificare",,
+"BAD-HOFGASTEIN-NORD",BHOF-NA,AT,4710.817N,01306.083E,835.0m,3,180,300.0m,,,"FACILE 18/36 - tra la statale e il fiume -  ATTENZIONE al centro del campo muretto circolare delimitato da recinizioni! SIP 0490_",,"N094E013_BAD_HOFGAISTEN_NORD_1.jpg;N094E013_BAD_HOFGAISTEN_NORD_2.jpg;N094E013_BAD_HOFGAISTEN_NORD_3.jpg"
+"BAD-HOFGASTEIN-SUED",BHOF-SB,AT,4708.850N,01307.067E,848.0m,3,170,390.0m,,,"MEDIO 17/35 -tra la strada e il fiume - ATTENZIONE ALLE RECINZIONI a inizio e fine prato! SIP 0491_",,"N094E013_BAD_HOFGAISTEN_SUD_1.jpg;N094E013_BAD_HOFGAISTEN_SUD_2.jpg;N094E013_BAD_HOFGAISTEN_SUD_.jpg"
+"Bramberg 1",BRAMB2,AT,4716.233N,01220.967E,814.0m,3,250,450.0m,,,"BUONO: 450 metri atterrare per 25: SEGNALATO con foto  da outlanding guide Austria_AT",,
+"Bramberg 2",BRAM22,AT,4715.667N,01219.400E,832.0m,3,70,500.0m,,,"BUONO: 500 metri atterrare per 25/07: SEGNALATO con foto  da outlanding guide Austria_AT",,
+"DORFGASTEIN",DORFGAB,AT,4713.450N,01306.517E,830.0m,3,180,450.0m,,,"MEDIO 18/36 - a est della strada atterraggio per para e aeromodelli con manica a vento SIP 0492_",,"N094E013_DORFGASTEIN_1.jpg;N094E013_DORFGASTEIN_2.jpg"
+"Ebene-Reichenauu",Ebeneauu,AT,4650.967N,01353.467E,1053.0m,3,45,600.0m,80.0m,,"04/22 OTTIMO. in leggera salita verso 04 .valle un po stretta per il circuito 13.6.2024",,
+"Eisenkappel",KA,AT,4630.500N,01434.833E,510.0m,3,160,350.0m,,,"FACILE: ATTERRARE PER 16/34.",,"N093E014_eisenkappel_1.jpg;N093E014_eisenkappel_2.jpg"
+"FEDERAUN",FEDERAB,AT,4634.233N,01347.967E,509.0m,3,260,500.0m,,,"MEDIO 26  Solo in caso di impossibilita' a raggiungere Noetsh - Campi coltivati SIP 0186_",,"N093E013_federaun_1.jpg;N093E013_federaun_2.jpg"
+"Feffernitz",FEFFE2,AT,4641.550N,01341.733E,506.0m,3,40,350.0m,,,"MEDIO atterrare per 04. non superare la linea elettrica rullando perche' c'e' un FOSSO!  altre opzioni in zona migliori",,"N093E013_feffernitz_1.jpg;N093E013_feffernitz_2.jpg"
+"Feldkirchen",LOKF,AT,4642.517N,01404.617E,520.0m,2,200,700.0m,,"122.705","Att frequenza 8.33 per 20/200 sottovento alianti a E",,"IMG85AB.jpg;IMGDA9F.jpg"
+"Ferlach",LOKG,AT,4631.933N,01419.767E,450.0m,2,220,640.0m,,"123.605","attenzione frequenza cambiata 2018 ",,"IMG3F7A.jpg"
+"Friesach",Lokh,AT,4655.667N,01425.900E,650.0m,2,170,700.0m,,"130.605","sottovento alianti a est",,"IMG44EB.jpg"
+"FURSTENFELD",LOGF,AT,4703.733N,01605.067E,253.0m,5,130,700.0m,,"122.705","13/31 in asfalto e altra in erba",,
+"gallizien",galliien,AT,4633.317N,01430.067E,445.0m,3,190,300.0m,30.0m,,"19/- BUONO solo per 190 leggera salita su prato - entrata a 0 - altre opzioni nelle vicinanze verificare colture - atterrato nel 2023",,"N093E014_gallizien2.jpg;N093E014_gallizien.jpg;N093E014_IMG_1979.jpeg"
+"Glanz",GLANZ2,AT,4644.433N,01302.933E,608.0m,3,270,400.0m,,,"BUONO: 400 metri atterrare per 28",,
+"Gloggnitz",AT,AT,4740.617N,01557.667E,430.0m,3,110,400.0m,,,"DATI PROVENIENTI NON DAL CVAO; DAL SITO www.landewiesen",,
+"GOGGAU",GOGGAU,AT,4647.950N,01409.000E,785.0m,3,40,600.0m,,,"04/22 DISCRETO.Valle stretta circuito ripido  non standard. linea elettrica  innoiqua parallela al campo lato NORD. 13.6.2024",,
+"GSSCHOEDER",GSCHOE    B,AT,4738.833N,01506.683E,640.0m,3,300,350.0m,,,"DIFFICILE 30/  - a nord del torrente in leggera salita un po inclinato verso il torrente. avvicinamento difficile",,
+"Hermagor",,AT,4637.700N,01323.150E,595.0m,3,90,600.0m,,,"MEDIO 800 metri atterrare per 09/27 linee alta tensione su testata 09 Preferibile Modendorf a 3 km: - fosso in mezzo al prato - nuova recinzione sul lato ovest!",,"N093E013_hermagor_2.jpg;N093E013_hermagor_1.jpg;N093E013_hermagor_3.jpg"
+"Hockfilzen",SA,AT,4728.333N,01237.167E,960.0m,3,130,400.0m,,,"DATI PROVENIENTI NON DAL CVAO ",,
+"Imst",TI,AT,4713.167N,01044.750E,720.0m,3,100,250.0m,,,"DATI PROVENIENTI NON DAL CVAO",,
+"INNERZWAIN",INNERZ,AT,4733.483N,01509.250E,775.0m,3,320,350.0m,,,"FACILE: prato pressoche' orizzontale  -/32 SIP_0422_",,
+"Innsbruck",TI,AT,4715.600N,01120.600E,580.0m,5,80,2000.0m,,"120.105","prenotazione e sottovento alianti Nord GLD 123.400   ATIS 126.025",,
+"JOHNSBACH",JOHNSB    B,AT,4731.733N,01437.100E,865.0m,3,100,200.0m,,,"DISCRETO: 10/-  da verificare",,
+"KALWANG",KALWAN    B,AT,4725.500N,01444.000E,760.0m,3,270,200.0m,,,"MEDIO 270/- attenzione linee di alta tensione a nord e a sud del campo - in salita verso ovest SIP 0198_",,"N094E014_kalwang_1.jpg;N094E014_kalwang_2.jpg;N094E014_kalwang_3.jpg"
+"KAPELLEN-MUERZ",KAPELLA,AT,4739.000N,01537.283E,700.0m,3,110,500.0m,,,"FACILE 11/29 avvicinarsi a 29 sopra un campo da tennis o 11 con una piccola curva sulla piccola collina - foresta e alberi in prossima'  della strada. SIP 0380_",,"N095E015_kappellen_1.jpg;N095E015_kappellen_2.jpg;N095E015_kappellen_3.jpg"
+"Kapfenberg",LOGK,AT,4727.467N,01519.717E,515.0m,2,70,600.0m,,"119.705","07/25 a est del paese",,"IMG57C.jpg;IMG3FB0.jpg"
+"KATZLING",KATZLI    A,AT,4714.567N,01431.833E,860.0m,3,140,400.0m,,,"BUONO 14/32  SIP 0354_",,
+"Klagenfurt",KA,AT,4638.567N,01420.267E,450.0m,5,100,750.0m,,"118.105","in spazio aereo controllato!",,
+"KRIEGLACH",KRIEGLA,AT,4732.500N,01532.650E,620.0m,3,160,470.0m,,,"FACILE 16/-  attenzione fossati! SIP 0202_",,"N095E015_klrieglach_3.jpg;N095E015_klrieglach_2.jpg;N095E015_klrieglach_1.jpg"
+"Krimml",SA,AT,4713.417N,01210.583E,1060.0m,3,220,300.0m,,,"DATI PROVENIENTI NON DAL CVAO",,
+"KUEB",KUEBB,AT,4741.000N,01553.333E,490.0m,3,210,300.0m,,,"MEDIO  campo1: att per 21 campo 2 att per 14 3-400 MT SIP 0204_",,"N095E015_kueb_1.jpg;N095E015_kueb_2.jpg;N095E015_kueb_3.jpg"
+"KUFSTEIN-LANGKAMPFEN",LOIK,AT,4733.850N,01207.650E,484.0m,2,60,800.0m,,"122.380","06/24 ",,
+"LANGENWANG",LANGENB,AT,4734.633N,01538.350E,642.0m,3,40,350.0m,,,"MEDIO 04/22 usare il prato a nord quello a sud della strada molto accidentato! SIP 0423_",,"N095E015_langenwang_1.jpg;N095E015_langenwang_2.jpg;N095E015_langenwang_3.jpg"
+"LANZEN-TURNAU",AT,AT,4733.367N,01519.383E,785.0m,2,70,505.0m,,"122.505","07/25 A est di Turnau",,"IMG8077.jpg;IMG7A32.jpg;IMGB790.jpg"
+"LEISACH",LEISACB,AT,4648.417N,01244.933E,670.0m,3,210,300.0m,,,"MEDIO: - att. per 21 - 2 campi disponibili tra il paese e il fiume - linea elettrica parallela ai campi - uno a sud del paese a fianco della statale l'altro a est dell'abitato SIP 0207_",,"N093E012_leisach_1.jpg;N093E012_leisach_2.jpg;N093E012_leisach_3.jpg"
+"Lendorf",ENok,AT,4649.983N,01324.917E,600.0m,3,100,900.0m,,,"buono: 250 metri. vicino al laghetto. atterrare per 10/28. strada in mezzo al campo facilmente evitabile in sicurezza. Ultima visita:2017",,"N093E013_lendorf_3.jpg;N093E013_lendorf2.jpeg;N093E013_lendorf1.jpeg"
+"LEOBEN/TIMMERSDORF",LOGT,AT,4722.767N,01458.050E,628.0m,2,120,625.0m,,"122.305","12/30 sottovento alianti a Nord",,"IMGFC67.jpg"
+"Lienz-Nickolsdorf",lokn,AT,4647.900N,01253.000E,636.0m,5,120,620.0m,,"122.505","dir 12/22 sottovento alianti a est attenzione raffiche e turbolenze severe con temporali",,
+"Madlig",ST,AT,4704.133N,01347.917E,1010.0m,3,220,300.0m,,,"DATI PROVENIENTI NON DAL CVAO Dati obsoleti. da controllare",,"IMGEB44.jpg;IMG43E0.jpg"
+"MALTA",ENok,AT,4658.600N,01328.133E,830.0m,3,160,530.0m,,,"BUONO 16/34 - ATTENZIONE:ALTA TENSIONE parallela sul lato ovest del prato sul lato est recinzione",,"N093E013_malta_3.jpg;N093E013_malta_1.jpg;N093E013_malta_2.jpg"
+"Mariazell",LOGM,AT,4747.367N,01518.017E,860.0m,5,150,500.0m,,"122.105","15/33 info glider: 123.400",,"IMGF6A3.jpg"
+"MATREI-OSTTIROL",MATREIA,AT,4659.117N,01232.767E,925.0m,3,150,250.0m,,,"BUONO: 15/-  atterrabile in entrambi i sensi nel campo a ovest dello stadio. fossati ai lati e a fine campo - manica a vento campo aeromodelli -  linee di alta tensione parallele alla pista da entrambi i lati",,"N093E012_matrei_1.jpg;N093E012_matrei_2.jpg"
+"Mauterndorf",LOSM,AT,4707.967N,01341.767E,1100.0m,2,70,820.0m,,"122.855","sottovento alianti a nord",,"IMG8649.jpg;IMGBB3E.jpg"
+"Mauthen",KA,AT,4639.833N,01301.550E,680.0m,3,290,300.0m,,,"BUONO:ATTERRARE preferibilmente per 29 - attenzione linee elettriche-  vari campi disponibili  leggerissima salita verso ovest. Uno e' un campo aeromodelli e manica a vento ",,"N093E013_mauten_2.jpg;N093E013_mauten_3.jpg;N093E013_mauten.jpg"
+"Mayerhofen",LOKM,AT,4658.517N,01422.250E,669.0m,2,80,400.0m,,"122.855","att. nuova freq 2018 ATT. NUOVE FREF08/26 A NORD OVEST DEL PAESE",,"IMG8E69.jpg"
+"Moarhauswiese",MOARH2,AT,4734.517N,01507.617E,730.0m,3,270,400.0m,,,"MEDIO: atterrare per 10/28",,
+"MOEDERNDORF",MOEDERA,AT,4636.700N,01321.233E,580.0m,3,290,400.0m,,,"BUONO -/29 subito a sud del fiume - 2 possibilita' a sud o nord della stradina che taglia il campo - linea elettrica  trasversale a meta' campo - meglio di hermagor! ",,"N093E013_moederndorf_1.jpg;N093E013_moederndorf_2.jpg;N093E013_moederndorf_3.jpg"
+"MUERZZUSCHLAG",MUERZZB,AT,4735.983N,01540.933E,780.0m,3,140,400.0m,,,"MEDIO 14/-  il campo sale verso sud! SIP 0212_",,"N095E015_murzzushlag_1.jpg;N095E015_murzzushlag_2.jpg;N095E015_murzzushlag_3.jpg"
+"MURAU",MURAU,AT,4706.467N,01411.000E,800.0m,3,280,500.0m,,,"BUONO: -/28 tra la linea ferroviaria e il bosco  - larghezza ridotta 35-45 metri possibile alternativa piu' a est",,"N094E014_murau_ost_1.jpg;N094E014_murau_1.jpg;N094E014_murau.jpg"
+"MURAU OST",MURA-O    A,AT,4706.983N,01413.267E,777.0m,3,40,390.0m,,,"BUONO 04/22 - a EST del paese sotto al monte tra la strada e il fiume - alternativa piu' vicino al paese lato sud del fiume sotto al monte SIP 0213_",,"N094E014_murau_ost_1000.jpg;N094E014_murau_ost_2.jpg;N094E014_murauost.jpg"
+"NEUBERG",NEUBERB,AT,4739.533N,01535.800E,720.0m,3,310,350.0m,,,"MEDIO  -/31 linea elettrica a sud ovest atterrare paralleli alla linea  SIP 0216_",,"N095E015_neuberg_1.jpg;N095E015_neuberg_2.jpg;N095E015_neuberg_3.jpg"
+"niederdorf",niedeorf,AT,4639.267N,01353.033E,503.0m,3,45,400.0m,60.0m,,"04/22 -BUONO: tre campi erbosi paralleli recintati ",,
+"Niederoblarn",LOGO,AT,4728.717N,01400.467E,652.0m,2,40,730.0m,,"122.705","04/22 2piste: erba e asfalto sottovento alianti NW",,
+"nikelsdorf",nikelorf,AT,4642.450N,01338.850E,540.0m,3,80,300.0m,50.0m,,"08- Buono ma un po inclinato verso NE - meglio paralleli vicino alla statale - atterrato nel 2023",,"N093E013_nickelsdrof1.jpg;N093E013_nickelsdrof2.jpg;N093E013_IMG_1887.jpeg"
+"Notsch",LOKN,AT,4634.833N,01337.700E,549.0m,2,90,710.0m,,"122.405","DIR 09/27 sottovento alianti a Nord LINEA ELETTRICA A SUD DEL CAMPO attenzione frequenza cambiata 2018",,"IMGB725.jpg"
+"OBERAICH",OBERAIA,AT,4724.183N,01512.400E,500.0m,3,210,400.0m,,,"BUONO varie possibilita' - vedi foto i campi a sud della strada sono in salita verso sud SIP 0382_",,"N094E015_oberaich_1.jpg;N094E015_oberaich_2.jpg;N094E015_oberaich_3.jpg"
+"OBERDORF",OBERDOA,AT,4728.150N,01507.283E,670.0m,3,100,400.0m,,,"BUONO 10/28 a sud della strada tra le case e la collina a sud SIP 0218_",,"N094E015_oberdorf_1.jpg;N094E015_oberdorf_2.jpg;N094E015_oberdorf_3.jpg"
+"OBERORT-TRAGOESS",OBEROR    B,AT,4731.967N,01504.300E,760.0m,3,90,280.0m,,,"MEDIO 09 leggera salita verso est SIP 0219_",,"N095E015_oberort_tragoess_1.jpg;N095E015_oberort_tragoess_2.jpg;N095E015_oberort_tragoess_3.jpg"
+"Obertilliach",OT,AT,4642.067N,01238.067E,1367.0m,3,280,300.0m,,,"MEDIO: solo PER 28/- A EST DI OBERTILLIACH. IL CAMPO SALE VERSO OVEST, LINEA ELETTRICA A NORD DEL CAMPO possibile alternativa a sud est del paese SU campo in salita (VEDI FOTO)",,"N093E012_obertilliach_1.jpg;N093E012_obertilliach_2.jpg;N093E012_obertilliach_3.jpg"
+"Paternion",Enok,AT,4643.133N,01338.317E,510.0m,3,120,300.0m,,,"BUONO 350 metri  atterrare per 12/30. In zona disponibili molti altri campi alternativi. ",,"N093E013_paternon_4.jpg;N093E013_paternon_1.jpg;N093E013_paternon_2.jpg"
+"Pernegg",PERNE2,AT,4721.417N,01520.583E,458.0m,3,340,700.0m,,,"segnato come gialla nella guida austriaca atterrare per 34_AT",,
+"Pichlern",Pichlern,AT,4644.283N,01403.050E,707.0m,3,320,300.0m,150.0m,,"32/14 OTTIMO vari campi verificare sfalci. Per finale in sicurezza verso Feldkirkner ",,
+"PINKAFELD",LOGP,AT,4723.183N,01606.650E,408.0m,2,150,630.0m,,"123.405","info glider 123.400 INFO 	122.855",,
+"plos",plos,AT,4713.233N,01434.183E,810.0m,3,140,230.0m,50.0m,,"14/23",,
+"PUCHBERG",PUCHBEA,AT,4747.600N,01553.233E,615.0m,3,90,0.0m,,,"BUONO: 09/27 lunghezza 250 m attenzione ai fossati! SIP 0226_",,"N095E015_puchberg_1.jpg;N095E015_puchberg_2.jpg;N095E015_puchberg_3.jpg"
+"Rabenstein",RABEN2,AT,4714.667N,01518.900E,411.0m,3,180,550.0m,,,"18/- MEDIO: linee elettriche parallele a ovest vicino al fiume segnato come gialla nella guida austriaca ",,
+"Radstadt",SA,AT,4722.750N,01327.667E,830.0m,3,80,300.0m,,,"DATI PROVENIENTI NON DAL CVAO",,
+"Ranten",RANTE2,AT,4709.300N,01406.133E,900.0m,3,90,300.0m,,,"MEDIO- 90/27  - a sud della strada - SIP 0228_",,"N094E014_ranten_1.jpg;N094E014_ranten_2.jpg;N094E014_ranten_3.jpg"
+"Rattendorf_jenig",RATTE2,AT,4637.450N,01314.283E,600.0m,3,130,600.0m,,,"DIFFICILE:600 metri atterrare per 13/31 diversi fossati linea el a sud del campo meglio Tressdorf a 3 km di distanza",,"N093E013_rattendorf_1.jpg;N093E013_rattendorf_2.jpg;N093E013_rattendorf_3.jpg"
+"REICHENFELS-OBDACH",REICHE,AT,4700.450N,01445.050E,790.0m,3,160,170.0m,,,"MEDIO: Kat B 16/34 DA CONTROLLARE",,
+"RESCHEN",RESCHEB,AT,4651.800N,01030.667E,1420.0m,3,180,380.0m,100.0m,,"BUONO: 0/18 CAMPI UN PO ONDULATI Due aree separate da un fosso In testata nord linea alta tension H=20 m In salita verso S-W In testata sud linea media tensione H=6 m  2023 MSC",,"N093E010_reschen_5.jpg;N093E010_reschen_6.jpg;IMGC303.jpg"
+"Reutte",TI,AT,4728.200N,01041.500E,855.0m,2,50,640.0m,,"122.405","CVAO_122_",,
+"Schwaz",TI,AT,4721.683N,01143.800E,530.0m,3,60,1000.0m,,,"DATI PROVENIENTI NON DAL CVAO; DAL SITO www.landewiesen.at",,
+"Seeboden",SEEBO2,AT,4649.500N,01330.267E,657.0m,3,150,320.0m,,,"MEDIO 320 metri - atterrare per 14/32: pratiche agricole presenti! SIP_0344_",,"N093E013_seeboden_1.jpg;N093E013_seeboden_2.jpg;N093E013_seeboden_3.jpg"
+"Shoder",ST,AT,4711.150N,01407.583E,870.0m,3,60,290.0m,,,"MEDIO: 06/24 a sud della strada - diversi appezzamenti - possibili fossati   sip_0233",,"N094E014_Shoder_1.jpg;N094E014_Shoder_2.jpg;N094E014_Shoder_3.jpg"
+"sillian est",silliest,AT,4644.783N,01227.650E,1070.0m,3,80,350.0m,,,"DISCRETO: 08/-. ALTERNATIVA A SILLIAN LINEA ELETTRICA A EST E A SUD",,"N093E012_sillian1.jpg;N093E012_sillian2.png"
+"Sillian-new",OT,AT,4644.883N,01225.833E,1103.0m,3,90,400.0m,,,"BUONO. ATTERRABILE PER 08 O 26 PARALLELI AL FIUME. EVITARE I PRIMI 50 METRI LATO EST C'e' UN CANALE. MANICA A VENTO ATTERRAGGIO PARA LATO NORD. ALTRI CAMPI piu' A EST",,"N093E012_sillian.jpg"
+"SPITAL-SEMMERING",SPITALB,AT,4736.733N,01544.750E,755.0m,3,50,200.0m,,,"MEDIO 05/-  lunghezza totale 430 ma ci sono 2 stradine che tagliano il campo SIP 0237_",,"N095E015_SPITALSEMMERING_1.jpg;N095E015_SPITALSEMMERING_2.jpg;N095E015_SPITALSEMMERING_3.jpg"
+"SPITZWIESEN",SPITZW    A,AT,4649.833N,01406.000E,805.0m,3,50,500.0m,,,"05/23 BUONO: leggera salita verso visto 05.13.6.2024",,
+"St Johann in Pongau",SA,AT,4721.750N,01312.183E,620.0m,3,20,300.0m,,,"DATI PROVENIENTI NON DAL CVAO ",,
+"St Johann in Tirol",TI,AT,4731.133N,01226.933E,670.0m,2,130,750.0m,,"120.355","DATI PROVENIENTI NON DAL CVAO",,
+"St Marein Muerzt",STMAR2,AT,4729.000N,01523.383E,536.0m,3,240,650.0m,,,"BUONO_ att per 24 vicino all'abitato, atterrare paralleli alla strada",,"N094E015_stmarein_1.jpg;N094E015_stmarein__2.jpg;N094E015_stmarein__3.jpg"
+"St. Donat",LOKR,AT,4644.583N,01424.750E,534.0m,2,240,400.0m,,"122.185","CAMPO ULM ",,
+"st. Martarethen",st.Mahen,AT,4648.483N,01353.483E,1011.0m,3,130,250.0m,150.0m,,"13/31 BUONO. in leggera salita verso 13. Vari campi nei dintorin  attenzione alle linee elettriche da scelgliere in base allo sfalcio 13.6.2024",,
+"Stadl Mur",StadlMur,AT,4705.783N,01400.083E,880.0m,3,230,450.0m,40.0m,,"05/23 Buono 2 campi separati da alberi. fonte landeweisen",,"N094E013_Schermata_20220722_alle_093901.jpg"
+"steindorf",steinorf,AT,4641.600N,01401.933E,507.0m,3,90,400.0m,100.0m,,"09-27 BUONO: vari campi a EST dal lago scegliere in base alle colture",,
+"Steinfeld_Gerlamoos",GERLA2,AT,4645.617N,01317.050E,574.0m,3,80,500.0m,,,"BUONO:  08/26  500 MT",,"N093E013_gerlamoos2.jpg;N093E013_gerlamoos.jpg"
+"STOJEN",STOJENB,AT,4739.483N,01539.133E,750.0m,3,90,320.0m,,,"MEDIO  09/- la valle sembra un po' stretta per fare un avvicinamento canonico SIP 0512_",,"N095E015_STOJEN_1.jpg;N095E015_STOJAN_2.jpg"
+"ST-OSWALD",ST-OSW    A,AT,4716.383N,01430.233E,945.0m,3,10,450.0m,,,"LUNGO e facile Ma in forte salita att. solo per 01/- SIP 0353_",,"N094E014_stoswald_1.jpg;N094E014_stoswald_2.jpg;N094E014_stoswald_3.jpg"
+"STUPPACH",STUPPAA,AT,4741.033N,01558.467E,420.0m,3,60,520.0m,,,"FACILE 06/24 SIP 0507_",,"N095E015_STUPPACH_1.jpg;N095E015_STUPPACH_2.jpg"
+"TECHENDORF",TECHENB,AT,4642.667N,01317.950E,935.0m,3,135,290.0m,,,"MEDIO15/-  parallelo alla strada vicino al lago - possibile anche campo perpendicolare 20/- dal lago in salita vedi FOTO SIP 0241_",,"N093E013_TECHENDORF_1.jpg;N093E013_TECHENDORF_2.jpg"
+"TERNITZ",TERNITA,AT,4742.500N,01601.000E,398.0m,3,40,250.0m,,,"FACILE  04/-  VARIE OPZIONI TRA IL PAESE E LA COLLINA A NORD OVEST. ATTENZIONE POSSIBILI COLTIVAZiONI SIP 0242_",,"N095E016_ternitz_1.jpg;N095E016_ternitz_2.jpg;N095E016_ternitz_3.jpg"
+"Toesen Sud",TI,AT,4700.400N,01035.550E,940.0m,3,40,400.0m,,,"DATI PROVENIENTI NON DAL CVAO CV_5_",,
+"TREFFEN",TREFFEA,AT,4639.600N,01352.000E,515.0m,3,140,500.0m,,,"FACILE 14/32  a nord est della statale - campo di dimensioni imperiali ultima visita 2017",,"N093E013_treffen_3.jpg;N093E013_treffen_4.jpg"
+"Tressdorf",TRESSDA,AT,4638.150N,01312.050E,610.0m,3,110,300.0m,,,"BUONO: 11/29 - a nord della strada a centro valle - diverse opzioni ATTENZIONE albero al centro CVAO CV_182_",,"N093E013_tressdorf_1.jpg;N093E013_tressdorf_2.jpg;N093E013_tressdorf_3.jpg;N093E013_tressdorf.jpg"
+"Trieben",LOGI,AT,4729.617N,01429.800E,696.0m,5,110,785.0m,,"122.505","dir: 29/11 sottovento alianti Sud",,"IMGEAF4.jpg;IMG45A2.jpg"
+"Uggovitz",Uggovitz,AT,4640.417N,01344.250E,505.0m,3,110,450.0m,60.0m,,"11/29 BUONO E SICURO in entrambe le direzioni. linee elettriche parallele a S-W. Atterrato nel 2019  ",,
+"Vorderberg",VORNO2,AT,4635.517N,01330.917E,570.0m,3,120,400.0m,,,"BUONO: 400 metri atterrare per 12: SEGNALATO COME facile (VERDE) con foto  da outlanding guide Austria_AT",,
+"Waissbach",SA,AT,4731.500N,01244.667E,660.0m,3,300,360.0m,,,"DATI PROVENIENTI NON DAL CVAO",,
+"Weissberg",Weisserg,AT,4654.000N,01406.100E,780.0m,3,160,400.0m,4000.0m,,"16/34. OTTIMO Enorme e privo di ostacoli. Linee elelttriche a Est. Altri campi nei dintorni. verificare fineagione 13.6.2024",,
+"Weiz Unterfladni",WEIZU,AT,4710.217N,01539.850E,396.0m,2,180,430.0m,,"122.180","aTTENZIONE DATI NON CVAO: SEGNALATO DA SEE YOU",,
+"WIEN SCHWECHAT",WIEN S LOWW,AT,4806.617N,01634.183E,183.0m,5,160,3610.0m,,"124.405","En/De | NO GLD",,
+"WIENER  NEUSTADT WEST",WR. NE LOXN,AT,4750.417N,01613.283E,287.0m,2,180,1000.0m,,"123.255","(En) | De | 123.25Mil",,"IMG7833.jpg;IMGBD6E.jpg"
+"WOERTH-RAURIS",WOERTH,AT,4711.933N,01258.850E,960.0m,3,80,300.0m,,,"BUONO: attenzione cavi funivia a sud del campo altro campo sotto il monte piu'  a nord atterrare per 08",,"N094E012_WOERT_1.jpg;N094E012_WOERT_2.jpg;N094E012_WOERT_3.jpg"
+"WR. NEUSTADT OST",WR. NE LOAN,AT,4750.600N,01615.483E,274.0m,5,100,1070.0m,,"122.655","En/De | NO GLIDERS!",,
+"WUERFLACH",WUERFLA,AT,4746.717N,01604.367E,380.0m,3,60,700.0m,,,"BUONO: 06/24 due possibili alternative tra i due paesi e a sud di gerasdorf SIP 0348_",,"N095E016_wurlflach_1.jpg;N095E016_wurlflach_2.jpg;N095E016_wurlflach_3.jpg"
+"Zell am See",LOWZ,AT,4717.550N,01247.233E,753.0m,5,80,300.0m,,"119.705","Pista in erba solo alianti atterraggio a richiesta pista in asfalto 660 mt.",,
+"ZELTWEG civ-mil",LOXZ,AT,4712.217N,01444.750E,677.0m,2,80,2700.0m,,"135.380","AEROPORTO MILITARE ""info"" 123,500 (civ.)""Zeltweg Radar"" 129.475 08L/26R (erba) 08R/26L (asfalto)",,
+"Alvaneu Bad",ALVANEU,CH,4640.067N,00939.517E,970.0m,3,80,300.0m,,," FONTE: ALZATE",,
+"Ambri Piotta",AMBRI,CH,4630.783N,00841.367E,988.0m,5,11,750.0m,,"118.530","LSPM   Pista asfaltata 750m 11 circuito dx - 29 circuito sx + pista in erba affiancata FONTE: ALZATE",,
+"Andeer",ANDEER,CH,4636.483N,00925.667E,966.0m,3,10,300.0m,,," FONTE: ALZATE",,
+"Andermatt",ANDERMAT,CH,4637.700N,00835.117E,1450.0m,3,230,350.0m,,," FONTE: ALZATE",,
+"Bad Ragaz",BADRAGAZ,CH,4700.900N,00928.917E,493.0m,5,300,480.0m,,"123.505","Aeroporto- Pista in asfalto 480m 12/30    LSZE FONTE: ALZATE",,
+"Bex",BEX,CH,4615.517N,00659.167E,400.0m,2,330,600.0m,,"122.155","circuito sx per 26 -circuito dx per 08 Pista in uso sud su erba - Frequenza club volo alianti 122.475",,
+"Charrat",CHARRAT,CH,4607.267N,00707.600E,459.0m,3,70,250.0m,,,"Abbastanza facile .superficie leggermente ondulata . Possibile atterraggio da due lati .Cavi elettrici nelle vicinanze .Fonte vvcvalais.ch     ok13  FONTE: ALZATE",,
+"Davos",DAVOS,CH,4648.900N,00950.933E,1560.0m,3,50,300.0m,,," FONTE: ALZATE",,
+"Disentis O",DISENTIO,CH,4642.183N,00851.433E,1150.0m,3,130,300.0m,,," FONTE: ALZATE",,
+"Fiesch Nord",FIESC,CH,4625.233N,00808.517E,1084.0m,3,0,0.0m,,," FONTE: ALZATE",,
+"Fuldera",CH,CH,4636.917N,01021.650E,1618.0m,3,110,300.0m,,,"BUONO: att 11/29 preferibile atterrare a nord della stradina fare attenzione ai fossati - vedi foto con linee tratteggiate (fossati). AGG MSC 2023",,"N093E010_fuldera_5.jpg;N093E010_fuldera_6.jpg;IMG4DBB.jpg;IMG6ED3.jpg"
+"Ilanz",ILANZ,CH,4646.517N,00913.067E,700.0m,3,90,300.0m,,," FONTE: ALZATE",,
+"Jenaz",JENAZ2,CH,4656.617N,00942.450E,709.0m,3,160,300.0m,,," FONTE: ALZATE",,
+"Klosters Auja",KLOST2,CH,4651.750N,00953.867E,1207.0m,3,100,300.0m,,," FONTE: ALZATE",,
+"Lavin",LAVIN,CH,4646.083N,01007.400E,1386.0m,3,90,300.0m,40.0m,,"SUFFICIENTE: ATT solo per 09/- Campo molto rialzato rispetto al fiume Fare attenzione alla quota durante l'avvicinamento Dosso vicino alla strada a 1/3 del campo MSC 2023",,"N093E010_LAVIN_1.jpg;N093E010_LAVIN_2.jpg"
+"LOCARNO",LSZL,CH,4609.650N,00852.717E,198.0m,5,80,800.0m,,"122.480","Circuito standard Sinistro verso Ovest o Destro verso Est . Frequenza club volo alianti 122.475 133.45 Atis ",,
+"Lodrino",LODRINO,CH,4617.617N,00859.583E,259.0m,5,16,800.0m,,"119.630","Circuito dx per 16 - cirtuito sx per 34 - Asfalto Aeroporto militare LSXR FONTE: ALZATE",,
+"Lugano",LUGANO,CH,4600.217N,00854.617E,280.0m,5,0,0.0m,,"120.255","LSZA .Controllo documenti e  Tasse di atterraggio  FONTE: ALZATE",,
+"Maloja",MALOJA,CH,4623.267N,00939.800E,1450.0m,3,360,600.0m,100.0m,,"OTTIMO: att 01/19 MSC 2023",,"N092E009_maiola_1.jpg;N092E009_maiola_2.jpg"
+"Mendrisio",MENDRSIO,CH,4553.167N,00858.650E,290.0m,3,160,190.0m,,,"DIFFICILE: Corto . Alta tensione a ovest  FONTE: ALZATE",,
+"Munster",MUNSTER,CH,4628.817N,00815.800E,1328.0m,5,50,800.0m,,"122.075","Due aeroporti vicini . Quello a Nord militare ridimensionato ora area faunistica - la pista rimasta viene usata per manifestazioni motoristiche . FONTE: ALZATE",,
+"Pfyn Finges",FINGES,CH,4618.333N,00736.133E,562.0m,3,40,500.0m,,,"Abbastanza facile tre campi . Scegliere in funzione delle colture . Evitare di passare da un campo all'altro .OK13 FONTE: ALZATE",,
+"Poschiavo",CH,CH,4617.900N,01004.717E,980.0m,3,150,400.0m,,,"BUONO: Diverse alternative.Attenzione a possibili scavi agricoli.  2022 MSC",,"N092E010_poschiavo_1.jpg;N092E010_poschiavo_2.jpg"
+"RAMOSCH",RAMOSCB,CH,4649.967N,01023.033E,1200.0m,3,240,280.0m,,,"BUONO -/24 Avvicinamento disagevole - l'atterraggio e' un terrazzamento tra paese e strada. In testata est terreno piU' alto del campo MSC 2023",,"N093E010_ramosch_5.jpg;IMGF1E1.jpg;IMG27F0.jpg;IMG54AB.jpg;IMGA339.jpg"
+"Raron",RARON,CH,4618.250N,00749.267E,636.0m,5,100,842.0m,,"129.980","Ridimensionato da controllare  FONTE: ALZATE",,
+"Rhaezuens",RHAEZ2,CH,4648.067N,00924.233E,650.0m,3,30,300.0m,,," FONTE: ALZATE",,
+"Rona J19",RONAJ2,CH,4633.300N,00937.583E,1408.0m,3,180,300.0m,,," FONTE: ALZATE",,
+"Rothenbrunnen 73",ROTENBRU,CH,4644.533N,00925.717E,630.0m,3,150,300.0m,,," FONTE: ALZATE",,
+"Sagogn",SAGOGN,CH,4647.333N,00915.483E,770.0m,3,70,300.0m,,,"Bel prato a Nord del campo da golf FONTE: ALZATE",,
+"Samedan Gld",SAMED,CH,4632.067N,00953.033E,1707.0m,5,30,1810.0m,,"135.330","Frequenza alianti 122.600",,"IMG3A2B.jpg"
+"San Vittore",SANVIORE,CH,4614.050N,00905.750E,265.0m,2,80,850.0m,,"122.080","Aeroporto Militare dismesso . LSXV FONTE: ALZATE",,
+"Savognin",SAVOGNIN,CH,4635.533N,00936.150E,1200.0m,3,0,0.0m,,," FONTE: ALZATE",,
+"Schiers",SCHIERS,CH,4658.533N,00940.150E,622.0m,3,110,300.0m,,," FONTE: ALZATE",,
+"SCHULS-PRADELLA",SCHU-P    B,CH,4648.183N,01019.767E,1170.0m,3,90,350.0m,,,"MEDIO 09/-  Valle stretta - atterraggio in salita verso EST - a sud del fiume vicino zona industriale  altro piu' a SE  a SURA (vedi foto1) SIP 0296_",,"N093E010_SCHULSPRADELLA_1.jpg;N093E010_SCHULSPRADELLA_2.jpg;N093E010_SCHULSPRADELLA_3.jpg"
+"Scuol",SCUOL,CH,4648.033N,01018.800E,1195.0m,3,225,400.0m,80.0m,,"SUFFICIENTE:Atterraggio solo per 22/-. In salita verso S-W. L'area utile puO' essere molto ridotta da colture stagionale. un'altro campo 1 chilometro a Est. 2023 MSC",,"N093E010_schuol_1.jpg;N093E010_schuol_2.jpg"
+"Sedrun",SEDRUN,CH,4640.667N,00845.933E,1398.0m,3,90,300.0m,,,"Su Google Earth sembra grande e bello FONTE: ALZATE",,
+"Sils",SILS,CH,4626.117N,00945.550E,1800.0m,3,70,400.0m,,,"Earth FONTE: ALZATE",,
+"Sion",SION,CH,4613.167N,00719.600E,483.0m,5,70,660.0m,,"118.280","LSGS   Aeroporto- Pista asfaltata + Pista in erba 550m riservata agli alianti 07/25  Tel. +41 796780555 FONTE: ALZATE",,
+"St. Maria",STMARIA,CH,4637.900N,01027.217E,1248.0m,3,210,210.0m,,,"MEDIO: campo in quota con IRRIGATORE al centro inclinato verso il centro valle Fonte  http://aussenlandefelder.wordpress.com/2008/06/ FONTE: ALZATE",,"N093E010_stmaria2008060801.jpg;N093E010_stmaria2008060802.jpg;N093E010_stmaria2008060803.jpg"
+"Stabio",sta,CH,4551.017N,00857.083E,336.0m,3,225,200.0m,,,"MEDIO: campo Aeromodelli buono consigliato da selvini",,
+"Surava-DA VERIFICARE",NO,CH,4639.767N,00936.917E,896.0m,3,80,300.0m,,," FONTE: ALZATE",,
+"Surrhe",SURRH2,CH,4643.300N,00855.967E,1023.0m,3,80,300.0m,,,"Linea elettrica Est-Ovest FONTE: ALZATE",,
+"Susch",SUSCH,CH,4644.567N,01004.833E,1430.0m,3,190,250.0m,50.0m,,"EMERGENZA:Atterrare per 19/-  Dislivelli importanti fuori dalle aree indicate",,"N093E010_sush_1.jpg;N093E010_sush_2.jpg"
+"Thusis",THUSI2,CH,4642.617N,00926.750E,670.0m,3,180,300.0m,,," FONTE: ALZATE",,
+"Tschamut",TSCHAMAT,CH,4639.433N,00842.967E,1660.0m,3,70,300.0m,,,"Campo da Golf club Sedrun FONTE: ALZATE",,
+"Turtmann",TURTMANN,CH,4618.250N,00742.733E,621.0m,2,80,0.0m,,"120.430","Ex militare chiuso FONTE: ALZATE",,
+"Zernez",CH,CH,4641.533N,01005.567E,1470.0m,3,270,300.0m,,,"BUONO: 27/09 Ferrovia rialzata in testata est Atterrando per 270° attenzione ai cavi della ferrovia Eseguire cicuito destro sia da E che da W MSC 2023",,"N093E010_zernez_1.jpg;N093E010_zernez_2.jpg;N093E010_zernez_3.jpg;N093E010_zernez_4.jpg;IMG8A95.jpg"
+"Zignau",ZIGNAU,CH,4644.650N,00900.733E,838.0m,3,80,300.0m,,,"Linea Elettrica Est-Ovest FONTE: ALZATE",,
+"ZUOZ",ZUOZ-SB,CH,4635.983N,00957.967E,1660.0m,3,40,400.0m,70.0m,,"BUONO 04/22 diverse alternative possibili: (vedi foto) campo da golf a sud est della strada. agg 2023 MSC",,"N093E009_zuoz_1.jpg;N093E009_zuoz_2.jpg;N093E009_zuoz_3.jpg;N093E009_Screenshot_20250427_alle_184344.png"
+"2Saint-Blaise",412D,FR,4452.333N,00636.467E,1200.0m,3,50,300.0m,,,"Page 166: 05/23 300m Grass. 3xDitches. For 230 go under cables. Land exactly where road meets field. (very short if landing N with finals over trees)",,
+"F emergenza Rosier",F Rosier,FR,4456.117N,00640.850E,1400.0m,3,0,400.0m,,,"emergenza",,
+"OULX",J10,FR,4502.633N,00650.333E,1050.0m,3,0,250.0m,,,"PRE WALKING ESSENTIAL",,"N000W001_J10_A_OULX.jpg;N000W001_J10_B_OULX.jpg;N000W001_J10_C_OULX.jpg"
+"Grobnicko",LDRG,HR,4522.767N,01430.233E,298.0m,5,90,1500.0m,,"123.505","09/27 vicino autodromo a est di Fiume Rijeka ",,
+"Agordo",ENok,IT,4616.733N,01201.833E,600.0m,3,160,400.0m,,,"BUONO: ATTERRAGGIO PER 16 paletti a meta' pista . visto 2019 leo-paolo",,"IMG9A92.jpg"
+"AGUSCELLO",FE,IT,4447.433N,01140.333E,6.0m,2,100,1000.0m,,"122.605","CVAO_148_",,
+"Albiano d'Iivrea",ALBIANO,IT,4526.500N,00756.167E,232.0m,2,140,300.0m,,"130.005","Flying Tigers- Atterrare sulla 14 con circuito Sx . FONTE: ALZATE",,
+"ALFONSINE",RA,IT,4430.000N,01156.683E,10.0m,4,130,450.0m,,"123.455","a E di BERLICETO_CVAO_158_",,
+"Alzate Brianza",Alzatnza,IT,4546.167N,00909.667E,385.0m,2,3,800.0m,,"123.505","LILB circuito sottovento sx per 03",,
+"Anzano",Anzano,IT,4545.600N,00912.717E,330.0m,3,60,400.0m,,,,,
+"Aosta",AOSTA,IT,4544.317N,00721.750E,545.0m,5,60,1599.0m,,"119.955","LIMW FONTE: ALZATE",,
+"Arcisate",ARCISATE,IT,4550.967N,00853.100E,350.0m,3,150,500.0m,,,"DIFFICILE: Ingresso da Nord-Ovest dal laghetto . Tombino a meta' sulla destra e linea elettrica in fondo a sud .Due campi adiacenti. COLTIVATI A GRANTURCO 2022 MSC",,"N091E008_Screenshot_20250428_alle_101744.png;N091E008_Screenshot_20250428_alle_101730.png"
+"AREA 51",PD,IT,4528.600N,01145.367E,20.0m,4,360,650.0m,,"130.005","CIRCUITO SINISTRO_CVAO_174_",,
+"ARGENTA",FE,IT,4434.950N,01155.367E,0.0m,4,70,450.0m,,,"FIANCHEGGIA CANALE_CVAO_155_",,
+"Armentarola-EMERGENZA",NO,IT,4633.217N,01158.000E,1650.0m,3,150,200.0m,,,"EMERGENZA: dir 15/- attatto a 0 toccare dopo stradina. Valle stretta probabile turbolenza . visto 2019 leo-paolo",,"N093E011_Schermata20201216alle115246.jpg"
+"Arnad",ARNAD,IT,4537.617N,00743.883E,340.0m,3,160,300.0m,60.0m,,"Buono. att per 16/-. brezza forte. attacco a 0 dove la stradina entra nel campo. Attenzione irrigatori a sx e dx! ATTENZIONE ALLE ROTOBALLE FONTE: Busca ",,"N091E007_arnad.jpg"
+"Asiago",LIDA,IT,4553.217N,01131.000E,1030.0m,2,80,1000.0m,,"122.605","ATTERRARE TASSATIVAMENTE PER 80. PISTA IN LEGGERA SALITA",,"IMG5BD9.jpg;IMGDC7E.jpg;IMGD20.jpg"
+"ASOLO ULM",ASOLO,IT,4545.500N,01153.767E,80.0m,2,170,360.0m,,"  130.005  ","17/35. ok 2025",,
+"AVIANO MIL",AVIANMIL,IT,4601.900N,01235.783E,124.0m,5,47,0.0m,,"120.125","AEROPORTO MILITARE VIETATO. SOTTO 800 QNH PER ATTRAVERSARE ATZ  CHIAMARE TOWER 134.100 O GROUND 122.100 SOPRA 800 QNH CHIAMARE AVVICINAMENTO 120.130 o 120.965",,
+"Barco_2020",TN,IT,4600.667N,01120.417E,440.0m,3,90,350.0m,,,"MEDIO: dir 09/27 linea elettrica 6-7 mt in testata ovest (segnalata) campo leggermente ondulato. Altro nei pressi piu' piccolo ma tagliato per para e delta (traffico!). brezza normalmente da est",,"N092E011_barco_1_800.jpg;N092E011_barco_2_800.jpg"
+"Bassano",VI,IT,4545.300N,01141.633E,110.0m,3,10,520.0m,,,"01/- BUONO. ATTENZIONE SE SFALCIATO. 2 campi paralleli con canale in mezzo FORNACE CON CIMINIERA In TESTATA 01. ",,"IMGA43B.jpg;IMG190E.jpg"
+"Bedizzole",BEDIZOLE,IT,4531.133N,01027.000E,190.0m,2,40,420.0m,,"130.005","ibella pista vicino a campo di golf, entrambe le testate a 0 . aviosuperficie silvio saroni. fonte salvadori",,
+"Belluno",LIDB,IT,4610.000N,01214.517E,378.0m,2,50,800.0m,,"119.655","atterrare per 05/23 sottovento a sud sul Piave",,"IMG3C76.jpg;IMG7DCB.jpg"
+"Benevagienna",CN06,IT,4430.183N,00749.300E,400.0m,4,180,420.0m,,,,,"N089E007_BENEVAGIENNA_0.jpg;N089E007_BENEVAGIENNA_1.jpg;N089E007_BENEVAGIENNA_2.jpg;N089E007_BENEVAGIENNA_2000.jpg;N089E007_BENEVAGIENNA_3.jpg"
+"Biella",LILE,IT,4529.750N,00806.150E,282.0m,5,160,1320.0m,,"123.055","aeroporto di Cerrione- Pista in asfalto 1320m 16-34 FONTE: ALZATE",,
+"Bisuschio",BISUSCHI,IT,4552.667N,00852.633E,350.0m,3,330,400.0m,,,"BUONO: 15/33 1 Km a sud alternativa discreta Campi coltivati quindi fare attenzione all'altezza delle colture. 2022 MSC",,"IMG33FB.jpg;N091E008_Screenshot_20250428_alle_102614.png"
+"Bisuschio2",Bisushio,IT,4552.050N,00852.450E,360.0m,3,190,400.0m,,,"0/- MAIS in estate! atterrare da N vicino al rudere sulla destra. a Sud cavi. non usare i campi laterali. fonte Fornari",,
+"Blu Silos",BluSilos,IT,4553.233N,01237.633E,11.0m,2,90,550.0m,,"130.005","atterrare per 09/27 testate libere da ostacoli",,
+"Bolzano",LIBP,IT,4627.617N,01119.600E,240.0m,2,10,700.0m,,"120.605","01/19 att. sempre in pista erbosa ad est. Attenzione pali illum. a nord della pista sul parcheggio aeromobili, sorvolare in finale con quota di sicurezza. Chiamare ATZ bolzano informazioni 120.60 per autorizz. attraversamento!",,"N092E011_bolzano_1.jpg"
+"Bordano Para",Bordano,IT,4618.517N,01306.767E,225.0m,3,180,440.0m,,,"18/36 BUONO - atterraggio Para - attenzione al traffico - entrata a zero solo in testata sud. usare la parte EST del campo",,"N092E013_bordano.png"
+"Borgo Ticino",BORGOTIC,IT,4542.483N,00835.733E,250.0m,2,180,330.0m,,,"In mezzo a un campo Golf  FONTE: ALZATE vicino a svincolo autostrada . difficile da vedre. solo cinesini nel nulla. Giuseppe Leoni",,
+"Borgomanero",BORGOMAN,IT,4543.567N,00827.717E,333.0m,3,320,240.0m,,," FONTE: ALZATE",,
+"BORGONE",NO,IT,4507.667N,00712.267E,416.0m,3,100,300.0m,,,"brezza da E SE, atterrare verso E. due campi paralleli",,"IMG1A67.jpg"
+"Bormio",BORMIO,IT,4627.483N,01022.033E,1235.0m,3,170,220.0m,30.0m,,"SUFFICIENTE:17/-  Finale sopra la funivia per 17 Attenzione alle ondulazioni e ai paletti di legno dopo la fattoria. In leggera salita 1 Km a sud alternativa discreta 2022 MSC",,"N092E010_bormio_1.jpg;N092E010_bormio_2.jpg;IMG7D88.jpg;N092E010_Screenshot_20250428_alle_102820.png"
+"BORMIO N-W",BORMIN-W,IT,4628.617N,01021.650E,1235.0m,3,180,220.0m,,,"SUFFICIENTE: Ingresso da nord - SOLO CIRCUTO SINISTRO!Attenzione ai cavi a ovest,In leggera salita. Aggiornamento  al 08.10.12 - Fonte RIZZANI",,"IMGF52D.jpg;IMG3605.jpg"
+"Brebbia",IVABREBBIA,IT,4549.333N,00839.067E,260.0m,3,350,300.0m,30.0m,"130.005","ottimo: 35/- Ingresso da Sud verso Nord ex aviosuperficie 2022 SMC",,"N091E008_brebbia_1.jpg;N091E008_brebbia_2.jpg;IMGEB1A.jpg"
+"Brescia",BRESCIA,IT,4534.367N,01012.767E,200.0m,3,205,300.0m,50.0m,,"BUONO: 20/- Ingresso da nord - circuito sinistro Lampioni stradali in testata nord.2022 SMC",,"N091E010_brescia_1.jpg;N091E010_brescia_2.jpg"
+"BRESSANONE",NO,IT,4642.100N,01139.233E,565.0m,3,180,290.0m,,,"DIFFICILE: 19/01 leggera salita Possibile coltivazione - linee di alta tensione a est e a sud del campo. visto 2019 leo-paolo",,"N093E011_bressanone_1.jpg;N093E011_bressanone_2.jpg"
+"BREZZO DI BEDERO (LUINO)",BREZZO,IT,4558.017N,00842.317E,320.0m,3,110,400.0m,50.0m,,"BUONO 11/-  ingresso da NW verso SE finale sopra casa isolata In leggera salita Toccare dopo la cascinetta isolata. sponda nord pali luce fondocampo fili alti (Campi della Contessa) 2022 MSC",,"IMG93B9.jpg;IMGB288.jpg;N091E008_Screenshot_20250428_alle_100422.png;N091E008_Screenshot_20250428_alle_100441.png"
+"BRIBANO",,IT,4605.581N,01205.448E,295.0m,3,40,250.0m,,,"dir. 04/22. aviosuperfice cinesini 250 metri. visitato 2016 belluno",,
+"Brivio",BRIVIO,IT,4543.867N,00927.033E,190.0m,3,100,300.0m,100.0m,,"SUFFICIENTE 10/- Finale molto corto per presenza collina, Valide alternative adiacenti. Scegliere il campo secondo le colture. 2023 MSC",,"N091E009_brivio_1.jpg;N091E009_brivio_2.jpg"
+"Brunico",BZ,IT,4648.700N,01155.633E,835.0m,3,360,400.0m,,,"BUONO: CAMPO IN LEGGERA SALITA VERSO NORD ",,"IMG7767.jpg;N093E011_wiese.png;N093E011_wiese2.png"
+"Busano",BUSANO,IT,4518.583N,00739.917E,300.0m,2,360,420.0m,,"130.005","Circuito SX per la 18  attenzione elicotteri lato Ovest del campo",,"IMG7352.jpg"
+"Caiolo Sondrio",LILO,IT,4609.267N,00947.550E,275.0m,5,270,900.0m,40.0m,"129.505","Prenotazione a 525 H sulla verticale della segheria . circuito dx per 27 - circuito sx per 09 ",,"N092E009_sondrio_1.jpg;N092E009_sondio_2.jpg;IMG1CD5.jpg"
+"Calcinate",LILC,IT,4548.583N,00846.083E,240.0m,2,100,700.0m,,"128.455","circuito sx per 10 su erba circuito dx per 28 ",,
+"Campari",CAMPARI,IT,4604.950N,00816.517E,230.0m,3,30,200.0m,,,"verif coordinate (ACAO) 200m 03/21 FONTE: ALZATE",,
+"CAMPITELLO-FASSA emergenza",NO,IT,4628.567N,01145.383E,1420.0m,3,90,400.0m,,,"EMERGENZA: solo 09 - cavi Funivia e linea elettrica parallela ai 2 campi disponibili preferibile quello parallelo al torrente- attacco a meta' campo dopo 2 fienili affiancati",,"N092E011_capitello_fassa_2.jpg;N092E011_capitello_fassa_3.jpg;N092E011_capitello.png"
+"CAMPO TURES",TAUFERA,IT,4654.817N,01157.533E,870.0m,3,160,450.0m,,,"BUONO 16/34 atterraggio ULM - larghezza 20m manica a vento in testata 34 tra la zona industriale e il paese di campo tures SIP 0477_",,"N093E011_TAUFERS_1.jpg;N093E011_TAUFERS_2.jpg;N093E011_TAUFERS_3.jpg"
+"Campoformido",LIPD,IT,4601.883N,01311.217E,100.0m,2,40,730.0m,,"119.055","SOTTOVENTO SX PER PISTA 04 DX PER PISTA 22 attenzione attitita' PARA",,
+"CAMPOSANTO",BO,IT,4447.400N,01109.283E,10.0m,4,180,500.0m,,,"CVAO_167_",,
+"capitello-fassa-new",ENok,IT,4627.983N,01143.500E,1375.0m,3,225,300.0m,,,"SUFFICIENTE: att- 22-/ atterrare tra linea elettrica e fiume paralleli al fiume toccare dopo stradina pianeggiante. visto 2019 leo-paolo",,"N092E011_atterraggioversoSW.jpg;N092E011_lato.jpg;N092E011_volo00002.jpg"
+"CAPRINO VERONESE",CAPRIESE,IT,4535.917N,01047.317E,250.0m,3,225,430.0m,90.0m,,"BUONO: 22/- Ingresso solo per 225° Cavi alta tensione in testata S-W 2022 MSC",,"N000W001_Screenshot_20250428_alle_101236.png;N000W001_Screenshot_20250428_alle_101224.png"
+"CARMAGNOLA",TO28,IT,4453.367N,00740.833E,230.0m,4,0,425.0m,,"130.005",,,"N089E007_Carmagnola.jpg"
+"CARNIA_NORD",ENok,IT,4622.133N,01307.783E,260.0m,3,180,350.0m,,,"MEDIO: ATTENZIONE POSSIBILI COLTIVAZIONI, BUONO E  PREFERIBILE (SE NON COLTIVATO) A CARNIA SUD. ATTENZIONE A META' CAMPO AVVALLAMENTO ATTERRARE PREFERIBILMENTE DIREZIONE SUD",,"N092E013_carnia_1.jpg;N092E013_carnia_2.jpg"
+"CARNIA_SUD",ENok,IT,4621.700N,01307.933E,250.0m,3,0,200.0m,,,"MEDIO: PREFERIBILE IN DIREZIONE NORD ENTRATA SENZA OSTACOLI ATTERRARE CORTI PRIMA DELL'ALBERELLO. SE IN DIREZIONE S ATTENZIONE ALL'ENTRATA: LINEA ELETTRICA A E E ALBERELLO: E' NECESSARIO ENTRARE BASSI TRA ALBERELLO E LINEA ELETTRICA (40 MT) ",,"N092E013_carnia_1000.jpg;N092E013_carnia_2000.jpg"
+"CARPI",MO,IT,4450.117N,01052.333E,20.0m,5,20,850.0m,,"123.005","OBBLIGO CHIAMATA RADIO_CVAO_170_",,
+"Carzago",CARZAGO,IT,4531.133N,01027.767E,195.0m,2,330,450.0m,,,"Aviosuperficie sull angolo NW del Golf",,
+"casarsaMIL",LIDK,IT,4557.200N,01249.033E,34.0m,2,0,0.0m,,"122.705","Eliporto al centro della ATZ classe D Casarsa Radio ground-457 mt SLM",,
+"Caselle",LIMF,IT,4512.100N,00738.967E,302.0m,5,360,3300.0m,,"129.280","aeroporto di Torino- Pista in asfalto 3300m 18/36 FONTE: ALZATE",,
+"Cassola",VI,IT,4544.517N,01148.367E,110.0m,4,350,420.0m,,"130.005","17/35. ok 2024 belluno",,"IMGC869.jpg;IMG6055.jpg;IMGFDBD.jpg"
+"CASTEL STURA",CN05,IT,4426.050N,00737.917E,445.0m,4,0,500.0m,,"130.005","        ",,"N088E007_Castelletto_0.jpg;N088E007_Castelletto_1.jpg;N088E007_Castelletto_2.jpg;N088E007_Castelletto_3.jpg"
+"Castellamonte",CASTMONT,IT,4521.533N,00743.150E,320.0m,2,130,365.0m,,"130.005","Corta e dislivello, cinesini poco visibili. 500 metri a Sud Est del ponte sul fiume Orco ",,"IMGCBE5.jpg"
+"Castellengo",CASTELLE,IT,4531.917N,00812.083E,218.0m,2,130,415.0m,,,"Campo volo  Memphis Belle FONTE: ALZATE",,
+"Castelletto Ticino",CATICINO,IT,4542.400N,00837.117E,220.0m,2,190,300.0m,,,"Cascina Landa- Pista in erba 300m 03/21 FONTE: ALZATE",,
+"cavalese",cavalnew,IT,4616.750N,01126.900E,836.0m,3,270,350.0m,,,"DIFFICILE: Ostacoli in testata Ovest: alberi e LINEA ELETTRICA  segnalata da 3 palloni bianchi e rossi- altezza circa 10 metri . Fondo fangoso dopo forti piogge. visto 2019 leo-paolo",,
+"Cavazzo_Alto",ENok,IT,4621.433N,01302.283E,373.0m,3,300,400.0m,,,"MEDIO: entrata DA EST paralleli alla linea di alta tensione - puntare su 2 alberelli a inizio  campo - campo in leggera salita molto regolare - preferibile a cavazzo basso",,"N092E013_cavazzoalto_1.jpg;N092E013_cavazzoalto_2.jpg;N092E013_cavazzoalto_3.jpg"
+"Cavazzo_Basso",ENok,IT,4622.083N,01301.900E,297.0m,3,270,200.0m,,,"MEDIO: dal paese puntare sul cespuglio dopo la strada atterrare CORTI verso OVEST - attenzione fossato a 3/4 di pista",,"N092E013_cavazzo_basso_1.jpg;N092E013_cavazzo_basso_2.jpg"
+"Cavazzo_Carnico_2024",NO,IT,4622.667N,01302.467E,294.0m,3,350,200.0m,20.0m,,"35/- STRETTO E CORTO. ENTRATA A 0. solo per 15m con manica a vento. ATTENZIONE ELETTRODOTTO A S - meglio CAVAZZO ALTO o BASSO",,"N092E013_cavazzo.jpg"
+"Cercivento",ENok,IT,4631.450N,01300.233E,556.0m,3,40,300.0m,,,"BUONO: CAMPO ULM ATTERRARE SOLO VERSO NE IN DIREZIONE 04 IN LEGGERA SALITA LUNGHEZZA 300 MT ATTACCO QUASI A ZERO",,"N093E012_cercivento_3.jpg;N093E012_cercivento_1.jpg;N093E012_cercivento_7.jpg"
+"Cerreto Castello",CERRETO,IT,4532.883N,00809.667E,305.0m,2,110,250.0m,,,"campo ulm Peschiere  . 600metri a sud Est di uno svincolo a quadrifoglio.fonte ulm.it FONTE: ALZATE",,
+"Chamois",CHAMOIS,IT,4550.017N,00737.050E,1800.0m,2,70,250.0m,,,"FONTE: ALZATE",,
+"Chatelair",CHATELAI,IT,4544.400N,00728.800E,509.0m,2,100,400.0m,,,"IGM Tra lo svincolo autostradale e la Dora FONTE: ALZATE",,
+"Chiuro",CHIURO,IT,4609.617N,01000.867E,360.0m,3,280,350.0m,90.0m,,"BUONO 28/- :Valutare la zona di atterraggio in funzione delle coltivazioni/arature Presenza di qualche paletto poco visibile 2022 MSC",,"N092E010_chiurlo_1.jpg;N092E010_chiuro_2.jpg;IMGAB01.jpg"
+"Chiuroest",CHIUROES,IT,4609.617N,01000.867E,360.0m,3,270,350.0m,,,"Fonte RIZZANI",,
+"Cimolais",Enok,IT,4615.883N,01228.067E,565.0m,3,350,3000.0m,,,"35/- MEDIO: AVIOSUPERFICIE: ATTERRARE SOLO PER 35 CAMPO IN SALITA AL 6% VERSO NORD. alberi alti in testata sud. visitato novembre 2025",,"N092E012_cimolais_1.jpg;N092E012_cimolais_2.jpg;N092E012_cimolais_3.jpg"
+"Clusone",CLUSONE,IT,4552.800N,00956.467E,550.0m,3,270,400.0m,,,"BUONO: atterrare vesto Ovest - linea elettrica a fine campo - Attenzione al fosso appena ad est della fattoria - ag: visto di persona 2022 MSC",,"N091E009_clusone_1.jpg;N091E009_clusone_2.jpg;IMG8BB.jpg"
+"Coccau -EMERGENZA",NO,IT,4631.000N,01336.533E,773.0m,3,310,190.0m,,,"DIFFICILE:campo CORTO ma in salita in erba ATTERRARE corti SOLO VERSO nord-ovest. utilizzare la parte destra del campo piu' regolare",,"N093E013_coccau_1.jpg;N093E013_coccau_2.jpg;N093E013_coccau_3.jpg"
+"CODIGORO",FE,IT,4448.433N,01206.317E,1.0m,2,180,700.0m,,"130.005","ATTERRAGGIO PER 18_CVAO_147_",,
+"COLICO-PIANA",COLICOB,IT,4609.800N,00925.300E,203.0m,3,60,250.0m,,,"MEDIO 06/24 Campo ulm - manica a vento - cavi in finale SIP 0115_",,"N092E009_colicopoiana_1.jpg;N092E009_colicopoiana_2.jpg;N092E009_colicopoiana_3.jpg"
+"COMINA",PN,IT,4559.700N,01239.400E,70.0m,2,180,1200.0m,,"128.455","PREFERIRE MANIAGO-DANDOLO. SOTTOVENTO ALIANTI OVEST DEL CAMPO SE PROVENIENTI DALLA PEDEMONTANA CHIAMARE AVIANO TORRE 122.100 SOTTO 800 QNH SOPRA CHIAMARE AVIANO AVVICINAMENTO 120.125",,
+"CONSELICE",RA,IT,4432.517N,01147.517E,1.0m,4,280,500.0m,,,"CVAO_154_",,
+"corbanese",corbaese,IT,4557.583N,01213.367E,170.0m,3,290,300.0m,,,"-29 DIFFICILE: dosso leggereo a inizo campo - ondulato",,
+"Cordevole",,IT,4611.450N,01207.150E,425.0m,3,0,0.0m,,,"lunghezza 450M. FONTE_BL",,
+"Cortenova",CORTENOV,IT,4600.267N,00922.867E,460.0m,3,140,240.0m,,,"SUFFICIENTE: Atterraggio preferenziale per 140 legg. salita pianta in testata NW A S-W campo ondulato con linea elettrica H = 10 mt. MEGLIO  2 Km a ovest aviosuperficie di Taceno Aggiornamento  Rizzani al 29.11.15",,"N092E009_cortenova_1.jpg;N092E009_cortenova_2.jpg"
+"Cortina Sud",ENok,IT,4631.200N,01208.000E,1150.0m,3,0,300.0m,,,"DIFFICILE: dir. 0/- CAMPO IN SALITA. atterrare a sud della stradina. finale sopra il campeggio. con brezza da sud usare ex aeroporto. altri campi in forte salita piu' a nord.",,"IMGB195.jpg;IMGDD38.jpg"
+"Cortina-NONTTERRABILE",ENok,IT,4634.450N,01206.900E,1301.0m,5,160,1200.0m,,,"NON ATTERRABILE 2026 costruito villaggio olimpico  ",,
+"Corvara",ENok,IT,4633.150N,01151.833E,1550.0m,3,270,300.0m,,,"BUONO: 27/- atterrare SOLO verso Ovest in leggera salita - nel 2015 presenti cinesini delimitatori di testa pista ovest . visto 2019 leo-paolo",,"N093E011_corvara_1.jpg;N093E011_corvara_2.jpg;IMG7C16.jpg"
+"Costermano 2025",COSTERM,IT,4535.167N,01045.533E,240.0m,3,340,230.0m,90.0m,,"OTTIMO: 34/16Attenzione ai cavi sulla srtadina Alternative valide nelle vicinanze Campo aeromodelli con manica a vento Tre alternative vicine 2022 MSC",,"N091E010_Screenshot_20250428_alle_095247.png;N091E010_Screenshot_20250428_alle_095123.png"
+"Cumiana",CUMIANA,IT,4456.317N,00725.733E,330.0m,2,150,450.0m,,"130.205","Attivita' di paracadutismo  FONTE: ALZATE",,"IMGCE13.jpg"
+"Cuneo Levaldigi",LIMZ,IT,4432.750N,00737.300E,387.0m,5,30,2100.0m,,"119.555","Savigliano Aeroporto- Pista in asfalto 2100m 03/21 FONTE: ALZATE",,
+"Dardago (mucca pazza)",ENok,IT,4603.000N,01232.633E,164.0m,3,50,240.0m,,,"DIFFICILE 05/- STRETTO (35 MT)-UNO DEI POCHI CAMPI A PRATO STABILE- DA UTILIZZARE SE I MOLTI CAMPI Piu' GRANDI MA COLTIVATI FOSSERO INATERRABILI ATTENZIONE campo dentro al ATZ di Aviano OBBLIGATORIO CHIAMARE TORRE 122.100 SOTTO 800 QNH ",,"N092E012_dardago_1.jpg;N092E012_dardago_2.jpg"
+"Deggiano",DEGGIANO,IT,4619.350N,01051.267E,805.0m,3,65,200.0m,,,"SUFFICIENTE: Atterraggio preferenziale per 06/-,Finale da ovest sopra le serre a sud. Attenziona alla rete h 4 mt Presenza paletti Aggiornamento  Rizzani al 25.09.10",,"N092E010_deggiano_1.jpg;N092E010_deggiano_2.jpg;IMG651D.jpg"
+"Dobbiaco",LIVD,IT,4643.600N,01213.817E,1240.0m,2,100,800.0m,,"118.855","dir. 10/28 aeroporto mil. controllo documenti attenzione traino vietato ai non soci aperto e gestito da aeroclub nei wk",,
+"Dubino",DUBINO,IT,4608.983N,00927.100E,180.0m,3,150,400.0m,40.0m,,"BUONO: dir. 15/33 In zona varie alternative (vedi foto). Scegliere il campo in funzione delle colture 2022 MSC",,"N092E009_dubino_5.jpg;N092E009_dubino_6.jpg;IMG596B.jpg;IMGB4B5.jpg;IMGE3EE.jpg"
+"ENEMONZO",ENEMONZO,IT,4624.250N,01253.100E,376.0m,2,70,450.0m,,"122.005","ATT 07/25 SOTTOVENTO ALIANTI A NORD DEL CAMPO DOSSO IN TESTATA 07",,"N092E012_enemonzo_3.jpg;N092E012_enemonzo_4.jpg"
+"Envie",ENVIE,IT,4441.883N,00724.167E,280.0m,2,35,630.0m,,"130.005","AVAG- Cascina Valentino- Pista in erba 630m 17/35 FONTE: ALZATE",,
+"Erba",erb,IT,4548.319N,00914.480E,270.0m,3,0,200.0m,,,"atterrare verso Ovest dopo stradina e dopo alta tensione -oppure verso nord a fianco campo calcio con linee elettriche a ovest e a nord",,
+"Feltre centro",BL,IT,4601.917N,01155.233E,320.0m,3,250,300.0m,,,"25/-linee media tensione parallela a N e linea su pali a EST TOCCARE SUBITO DOPO LA STRADA STERRATA  ok 2024 belluno",,"IMG8C3C.jpg;IMGEFA1.jpg"
+"FERRARA",FE,IT,4448.767N,01136.817E,6.0m,5,9,800.0m,,"122.505","ALIANTI CIRCUITO SUD - ATTENZIONE ATTIVITA PARACADUTISTI - ATTENZIONE AEROMODELLISMO SULLA SEDE ESAGONO A SUD DELLA PISTA_CVAO_145_",,
+"Fondotoce",FONDTOCE,IT,4556.500N,00829.717E,200.0m,3,230,500.0m,,,"Bel campo 500 metri a a Nord dell'estuario del fiume Toce .Ingresso da Nord-Est FONTE: ALZATE",,
+"Fonzaso",BL,IT,4600.367N,01149.967E,330.0m,3,140,200.0m,,,"dir: 14 ATTENZIONE CAVALLI AL PASCOLO CVAO CV_74_ visitato 2016 belluno",,"IMG5CD5.jpg;IMGD659.jpg"
+"Fornasette",FORNSETE,IT,4600.117N,00847.617E,393.0m,3,0,200.0m,,,"ATTERR SUD! In svizzera piantonamento! (ACAO) FONTE: ALZATE",,
+"Forno di Zoldo",ENok,IT,4620.883N,01211.200E,831.0m,3,300,195.0m,,,"DIFFICILE: attacco a 0 dopo eliporto - campo in salita in erba ATTERRARE corti SOLO VERSO nord-ovest mantenendosi paralleli alla strada sulla parte destra del campo",,"N092E012_zoldo2.jpg;N092E012_zoldo1.jpg;N092E012_Screenshot_20260218_alle_101509.png"
+"FRANCOLINO",FE,IT,4453.650N,01140.150E,1.0m,4,310,400.0m,,,"CVAO_162_",,
+"Gad",NO,IT,4502.700N,00651.000E,1050.0m,3,0,0.0m,,,"brezza da E-NE. Occhio cavi elettrici a W del campo.",,
+"Gaggiolo",gag,IT,4550.767N,00854.783E,395.0m,3,225,300.0m,50.0m,,"BUONO: 21/03 campo ULM A PISTA INCASSTA TRA DUE RILIEVI 2022 MSC/",,
+"Gagliano",UD,IT,4603.333N,01325.667E,100.0m,4,0,400.0m,,"130.005","alberi in testata 18",,"IMG4C2.jpg"
+"Garzigliana",GARZIGLI,IT,4450.050N,00721.833E,315.0m,2,100,450.0m,,,"Merlo Romano- Pista in erba 450m 10/28 FONTE: ALZATE",,"IMG8926.jpg;IMGC546.jpg"
+"Gattinara avio",GATINARA,IT,4536.267N,00819.467E,275.0m,2,170,5000.0m,,,"vicino a capannoni gialli, atterraggio verso N",,
+"Gavardo",GAVARDO,IT,4534.183N,01027.217E,270.0m,3,150,300.0m,,,"BUONO: 19/- Campo in salita - Atterrare solo da NW verso SE, Nelle vicinanze alcune alternative, 2022 MSC",,"N091E010_gavardo_1.jpg;N091E010_gavardo_2.jpg;IMGD7EF.jpg"
+"Gavardo2",Gavardo2,IT,4534.000N,01026.217E,270.0m,3,315,350.0m,100.0m,,"Ingresso solo da SE. 2022 MSC",,"N091E010_gavardo2_1.jpg;N091E010_gavardo2_2.jpg"
+"Gironico",GIRONICO,IT,4547.950N,00900.050E,360.0m,3,20,250.0m,,,"SUFFICIENTE: Atterraggio solo da sud ATTENZIONE: Nella parte nord due linee alta tensione h = 15M (VEDI FOTO). 2022 MSC",,"N091E008_gironico_1.jpg;N091E008_gironico_2.jpg"
+"Giustino",GIUSTINO,IT,4608.300N,01046.000E,760.0m,3,190,200.0m,40.0m,,"BUONO: 19/- Ingresso a zero solo da nord verso sud. Piante alte in testata sud. 2023 MSC",,"N092E010_GIUSTINO_1.jpg;N092E010_Screenshot_20250428_alle_091754.png"
+"Gorizia",GO,IT,4554.367N,01335.967E,60.0m,2,40,750.0m,,"119.855","Pista chiusa al traffico",,"IMG8342.jpg;IMGE437.jpg"
+"Gorle",GORLE,IT,4542.550N,00943.467E,270.0m,3,190,300.0m,60.0m,,"BUONO: ag: ci sono atterrato, attenzione all'altezza dell'erba! Alternative valide nelle vicinanze. Aggiornamento  Rizzani al 06.12.15 2022 SMC",,"N091E009_GORLE_1.jpg;N091E009_GORLE_2.jpg"
+"Granate",gra,IT,4546.986N,00903.505E,312.0m,3,180,250.0m,,,"vicino alla rotonda buono consigliato da selvini",,
+"Grigno",TN,IT,4601.717N,01134.933E,284.0m,3,310,500.0m,,,"ATTERRARE SOLO PER 31 TOCCARE SUBITO DOPO LA STRADINA linea elettrica lato sud CVAO CV_73_ visitato 2016 ",,"IMG1BF5.jpg"
+"Gron",BelveON),IT,4608.250N,01205.950E,345.0m,3,350,280.0m,,,"35/-. linea elettrica a meta pista.. atterrare verso NO. Rif. stadio. belluno ok 2024",,
+"GRUM(ARSON)",,IT,4603.738N,01155.794E,430.0m,3,300,200.0m,,,"dir. 30. linea alta tensione a fine campo lunghezza 200M in salita. visitato 2016 belluno",,
+"Interno",,IT,4614.550N,01206.033E,480.0m,3,0,0.0m,,,"lunghezza 300M. FONTE_BL",,
+"Iseo",ISEO,IT,4539.117N,00959.883E,199.0m,3,230,300.0m,,,"EMERGENZA:Corto entrare da Nord-Est. Dal 2015 risulta coltivato quindi meglio riferirsi a Provaglio. Molti vigneti nei campi attorno. 2022 MSC",,"N091E009_ISEO_1.jpg;N091E009_ISEO_2.jpg"
+"Kong",KONG,IT,4545.783N,00926.733E,200.0m,2,170,300.0m,20.0m,"130.005","OTTIMO: Atterrare in asse pista - Circuito dx per 18 - circuito sx per 36 - Attenzione ai capannoni a lato della pista Pista asfaltata = 300 m - In testata N altri 70 m in erba 2023 MSC",,"N091E009_KONG_1.jpg;N091E009_KONG_2.jpg"
+"La Poncia",LAPONCI,IT,4547.600N,00918.950E,270.0m,3,170,500.0m,,,"OTTIMO: 35/17 Attenzione alle porte da polo - Alternativa prato a sud. 2023 MSC",,"N091E009_LAPONCIA_1.jpg;N091E009_PONCIA_2.jpg"
+"Laggio Cadore-EMERGENZA",NO,IT,4630.083N,01228.717E,900.0m,3,170,180.0m,,,"EMERGENZA: inaterrabile coltivato! SOLO VERSO SUD-EST CAMPO IN LEGGERA SALITA SU CAMPO OBLIQUO RISPETTO ALLA STRADA - TRA IL DOSSO A SX E GRUPPO DI ALBERI DA TENERE A DX.  PARTE CENTRALE DA EVITARE PER COLTIVAZIONi",,"N093E012_laggio_3.jpg;N093E012_laggio_1.jpg"
+"LagoPredil-emergenza",NO,IT,4625.017N,01333.517E,960.0m,3,220,150.0m,,,"EMERGENZA: per 22/-. Greto sconnesso ma atterrabile a 0 dal lago. Attenzione a dossi e ghiaie grosse. Vento forte!",,
+"LAMANDRIA",LAMANRIA,IT,4510.383N,00732.133E,310.0m,3,0,0.0m,,,"PISTA AUTO DISMESSA - MEGLIO USARE LE DUE TESTATE -  PER USCIRE OCCORRE CONTATTARE LA SORVEGLIANZA AL NUMERO 011 0061700",,"N000W001_LAMANDRIA.JPG;N000W001_LAMANDRIA_1.JPG;N000W001_LAMANDRIA_2.JPG"
+"LANA_Golf_EMERGENZA",NO,IT,4635.600N,01109.933E,287.0m,3,160,250.0m,,,"EMERGENZA, solo verso SUD, linea alta tensione a sud, CAMPO DA GOLF",,"N093E011_mapslana250mt1_600.jpg;N093E011_7_MOD600.jpg"
+"Langang",Langang,IT,4651.833N,01253.500E,860.0m,3,60,240.0m,60.0m,,"0/-attenzione linee elettriche segnate in rosso su foto visto su SIP AT",,"N093E012_Schermata20210517alle150934.jpg"
+"Lavis",TN,IT,4607.733N,01105.667E,230.0m,3,240,700.0m,,,"DISCRETO att 24/- difficolta' per possibile brezza forte e turbolenta CAMPO linea elettrrica testata 24 .CHIUSO CON RECINZIONE RECUPERO DIFFICOLTOSO ",,"IMG8A2E.jpg;IMG43AE.jpg;N092E011_lavis1.png;N092E011_lavis2.jpg"
+"LEGNAGO",VR,IT,4508.000N,01117.500E,10.0m,2,340,600.0m,,"119.730","CVAO_175_",,
+"Livigno",LIVIGNO,IT,4632.667N,01008.583E,1810.0m,3,210,300.0m,,,"BUONO: Dir: 3/21, a est del paese - a sud della strada che taglia la valle a meta' paese  - atterrare su campo parallelo e vicino alla statale - al di fuori delle zone segnate attenzione fossati e terreno sconnesso. MSC 2023",,"N093E010_livigno_1.jpg;N093E010_livigno_2.jpg;N093E010_livigno_3.jpg;N093E010_livigno_5.jpg"
+"Longarone",ENok,IT,4616.583N,01218.250E,470.0m,3,175,300.0m,,,"17/- MEDIO: MOLTO SCONNESSO A NORD DELLA MANICA A VENTO - ATTERRARE PER S-O EVITANDO I PRIMI METRI SCONNESSI - POSSIBILI FIERE - ATTENZIONE PALETTI NELLA PARTE SUD VICINO AL PARCHEGGIO FIERA ",,"N092E012_longarone_1.jpg;N092E012_longarone_2.jpg;IMG41BC.jpg"
+"Lovere (COSTA VOLPINO)",Lovere,IT,4548.983N,01005.783E,190.0m,3,220,300.0m,,,"BUONO: Quattro campi dir: 4/22. A volte rotoballe. cavi bassi a ovest della fattoria. Pista ULM a sud del campo segnalato, Corta. Alternative nelle vicinanze, vedi foto. 2022 MSC",,"N091E010_lovere_1.jpg;N091E010_lovere_2.jpg;IMGA200.jpg"
+"LUGO",RA,IT,4423.900N,01151.317E,0.0m,5,30,800.0m,,"119.655","PISTA IN ASFALTO / ERBA_CVAO_159_",,
+"Malborghetto - EMERGENZA",ENok,IT,4630.333N,01325.767E,720.0m,3,80,250.0m,,,"EMERGENZA: ATTERRARE SOLO VERSO EST. ATTENZIONE RECINZIONI IN TESTATA. ATTENZIONE paletti del metano a nord. TENERSI SULLA PARTE SUD del campo  Leggera salita. ATTENZIONE FOSSO VISIBILE A 3/4 CAMPO ultima vistita 2017",,"N093E013_malborghetto_1.jpg;N093E013_malborghetto_2.jpg;N093E013_malborghetto_3.jpg;N093E013_malborghetto_4.jpg"
+"Male",TN,IT,4620.367N,01054.267E,740.0m,3,70,300.0m,,,"ATTENZIONE PALETTI! PREFERIBILE PELLIZZANO due campi separati da stradina rialzata da evitare 2 linee elettriche ai lati. direzione preferibile 0-S-O Rif: piccolo stagno a sud. DAL PAN SEGNALA UN CAMPO PIU' A OVEST (VEDI ULTIMA FOTO) MSC 2023",,"N092E010_male_1.jpg;IMGC552.jpg;N092E010_Screenshot_20250427_alle_192312.png"
+"Malonno",MALONNO,IT,4607.333N,01019.583E,500.0m,3,220,300.0m,30.0m,,"BUONO: ATTENZIONE LINEE ELETTRICHE VERSANTE EST campo C1 Ingresso per 22/- con circuito sinistro. campo c2 ingresso per 40 leggera salita attenzione ai plinti. (VEDI FOTO) 2023 MSC",,"N092E010_malonno_1.jpg;N092E010_malonno_2.jpg;IMG43F4.jpg;N092E010_Screenshot_20250428_alle_110344.png"
+"Maniago-dandolo",ENok,IT,4607.500N,01243.833E,250.0m,3,170,1200.0m,,,"BUONO: AVIOSUPERFICIE ENORME. CONSIGLIATO ATTERRAGGIO PARALLELO ALLA STRADA VICINO LA MANICA A VENTO",,"N092E012_maniago_1.jpg;IMGAF78.jpg"
+"Mantana",Mantana,IT,4646.467N,01152.117E,826.0m,3,45,200.0m,,,"DIFFICILE: dir 45/- leggera salita parzialmente coltivato. visto 2019 leo-paolo",,
+"Mascioni",MASCIONI,IT,4554.000N,00843.367E,397.0m,2,80,520.0m,,,"OTTIMO: dir. 08/26 pref per 08 Aviosuperficie privata. 2022 MSC",,"N091E008_mascioni_1.jpg;N091E008_mascioni_2.jpg"
+"Masera",MASERA,IT,4608.000N,00818.350E,281.0m,2,18,870.0m,,"130.005","Pista in erba 870m 18/36 inoltre pista in asfalto 500m cirtuito dx per 18 circuito sx per 36. le piste si incrociano. 4 colpi di mike per direzione e intensitva' vento FONTE: ALZATE",,
+"MEDICINA",BO,IT,4430.833N,01135.400E,16.0m,2,40,1000.0m,,"130.005","CIRCUITO a W0_CVAO_152_",,
+"Meggiana",MEGGIANA,IT,4544.800N,00802.483E,1561.0m,2,40,216.0m,,,"Pista lunga 216 mt e pendenza massima del 18 percento.  Quota 1600 mt omologata come aviosuperfice. FONTE: ALZATE",,
+"MERANO - EMERGENZA",NO,IT,4639.650N,01109.150E,325.0m,3,90,170.0m,,,"SOLO EMERGENZA - ippodromo- POSSIBILE SOLO USANDO rettilinei ippodromo (larghezza 20x600m) ALTAMENTE DEPRECATO!",,
+"Mesenzana",MESENANA,IT,4558.633N,00844.700E,219.0m,3,140,400.0m,,,"BUONO: attenz ai fossi ai margini.attenzione Coltivazioni 2021 (ACAO) FONTE: ALZATE",,
+"MOLINELLA",BO,IT,4435.833N,01139.317E,3.0m,4,30,1000.0m,,"126.955","CIRCUITO ALIANTI A EST PISTA - MOTORE CIRCUITO a W - ATTENZIONE PARA - AEROMODELLI A W_CVAO_151_",,
+"Moncrivello",MCRIVELL,IT,4519.317N,00800.017E,290.0m,2,170,300.0m,,,"Lucchina Fly Club FONTE: ALZATE",,
+"Moncucco",MONCUCCO,IT,4520.833N,00755.167E,234.0m,2,18,650.0m,,,"pista erbosa 650m 18/36 FONTE: ALZATE",,
+"Mondovi avio",Mondovio,IT,4424.783N,00748.633E,404.0m,2,30,500.0m,,"130.005","occhio aeromodelli",,
+"Mongrando",MONGRAND,IT,4531.333N,00800.983E,374.0m,3,170,150.0m,,,"Alpi Delta Biella . Pista corta adatta a delta a motore  FONTE: ALZATE",,
+"MONTAGNANA",PD,IT,4514.717N,01125.450E,20.0m,2,290,1000.0m,,"118.980","CVAO_164_",,
+"Montalto d'ora",MONTALTO,IT,4529.167N,00750.667E,257.0m,2,140,600.0m,,"130.005","Circuito Sinistro . Aviosuperficie Ivrea FONTE: Busca Circuito Sinistro,  parallela al fiume",,"IMGDC47.jpg;IMG1683.jpg;IMG73E6.jpg"
+"Montebello",VI,IT,4525.933N,01123.217E,150.0m,3,110,400.0m,,"130.005","Linea elettrica in testa 10. att per 11/28 DATI PROVENIENTI NON DAL CVAO",,"IMG28FE.jpg;IMGE19C.jpg"
+"MONTEGALDELLA",VI,IT,4526.617N,01138.967E,20.0m,4,100,600.0m,,"130.005","CIRCUITO A NORD_CVAO_173_",,
+"mura1",mura,IT,4558.117N,01209.583E,213.0m,3,45,200.0m,,,"04/- MEDIO campo in leggera salita. attenzione linea elettrica in finale. toccare dopo la stradina. prato stabile",,"N091E012_Screenshot_20260218_alle_125616.png;N091E012_Screenshot_20260218_alle_125627.png;N091E012_Screenshot_20260218_alle_125557.png"
+"mura2",cison1,IT,4557.983N,01209.500E,211.0m,3,30,200.0m,,,"03/- DIFFICILE: ingresso da sud. linea elettrica a sx. sconnesso ultimo tratto. entrare a un quarto del campo. attenzione strada alta lato dx",,"N091E012_Screenshot_20260218_alle_125616000.png;N091E012_Screenshot_20260218_alle_125324.png;N091E012_Screenshot_20260218_alle_125357.png"
+"Muscoline",MUSCOLIN,IT,4533.250N,01026.617E,187.0m,3,190,300.0m,40.0m,,"BUONO:Ingresso da N verso S, Recupero a nord da via Burago. 2022 MSC",,"N091E010_muscoline_1.jpg;N091E010_muscoline_2.jpg"
+"nervesa",TVNER,IT,4550.333N,01211.633E,179.0m,4,160,300.0m,30.0m,,"16/-FACILE aviosuperficie baracca Jonathan Collection",,
+"NEUSTIFT-EMERGENZA",NO,IT,4645.450N,01138.917E,670.0m,3,200,300.0m,,,"SOLO EMERGENZA -/20 aeroporto per aeromodelli - manica a vento - sdolo 15 metri secondo me assai stretto ",,"N093E011_neusfift.png;N093E011_neusfift2.png"
+"niederrasen",niedesen,IT,4647.233N,01203.000E,1100.0m,3,200,250.0m,,,"BUONO: 02/20. Diversi campi buoni alternativi nella valle. da scegliere in base all'altezza erba",,"N093E012_niederrassen.jpg"
+"Nuvolera",NUVOLERA,IT,4531.167N,01022.600E,110.0m,3,320,400.0m,,"130.005","Entrare in circuito per la pista 32 da Sud . Attenzione a fili poco visibili. Sulla superstada da Brescia 10 km verso Salo' in prossimita' stabilimento ITALCEMENTI sul lato destro. FONTE: ALZATE",,
+"OBERVINTL",ENok,IT,4648.683N,01145.017E,750.0m,3,100,400.0m,,,"MEDIO: 10/28 attenzione parzialmente coltivato con fossato divisorio vari campi verificare possibili coltivazioni. visto 2019 leo-paolo",,"N093E011_obervintl_1.jpg;N093E011_obervintl_2.jpg;N093E011_Schermata20201216alle112958.jpg;N093E011_Screenshot_20260218_alle_102202.png"
+"OLANG-VALDAORA",OLANGA,IT,4645.350N,01201.467E,1095.0m,3,180,300.0m,,,"BUONO 18/- parallelo a stradina - a sud ovest di Valdaora di Sopra",,"N093E012_olang_valdaora_1.jpg;N093E012_olang_valdaora_2.jpg;N093E012_olang_valdaora_3.jpg"
+"Orio",ORIOSERI,IT,4540.133N,00942.017E,238.0m,5,100,2940.0m,,"126.505","LIME . Bergamo . FONTE: ALZATE",,
+"Ospedaletto",TN,IT,4602.750N,01132.450E,315.0m,3,120,400.0m,,,"MEDIO: dir: 12/30 fra fiume e statale manica a vento cinesini parte centrale sfalciata per ulm linea elettrica parallela alla pista  visitato 2016 ",,"IMG7933.jpg"
+"OZZANO",BO,IT,4428.333N,01132.483E,30.0m,2,30,800.0m,,"128.455","CIRCUITO W SUI LAGHETTI - ZONA ACROBATICA E CVAO_153_",,
+"PADOLA valgrande",ENok,IT,4637.833N,01226.983E,1300.0m,3,290,400.0m,,,"BUONO:ATTERRARE per 29 IN SALITA 6% A SINISTRA (sud) DEI PALI ELETTRICI ALBERI IN TESTATA LUNGHEZZA 400 MT ",,"N093E012_padolavalgrande_1.jpg;N093E012_padolavalgrande_2.jpg;N093E012_padolavalgrande_3.jpg"
+"PADOVA",PD,IT,4523.867N,01150.917E,10.0m,5,40,500.0m,,"123.255","CIRCUITO SX 40 - OBBLIGO CHIAMATA RADIO - PISTA ERBA ALIANTI A W DI ASFALTO - INFO: 126.425",,
+"PALUS S.MARCO-EMERGENZA",NO,IT,4632.100N,01217.767E,1191.0m,3,280,250.0m,,,"EMERGENZA. ATTERRABILE PER 28 CON AVVICINAMENTO DIFFICILE. ALBERI ALTI IN TESTATA. CAMPO IN LEGGERA SALITA ENTRARE DA EST SOPRA IL FIUME VIRARE A 45 IN TESTATA VERSO DX QUANDO ALLINEATI. ATTENZIONE COLONIE CAMPEGGI - ALTAMENTE DEPRECABILE",,"N093E012_palus1.jpg;N093E012_palus2.jpg"
+"Paluzza-NON ATTERRABILE",UD,IT,4632.600N,01300.467E,690.0m,3,350,300.0m,,,"lavori di posa tubi in corso 2025 DIFFICILE: ATTERRARE VERSO NORD PENDENZA DEL 4% A SALIRE VERSO NORD. PREFERIRE campo ULM di Cercivento",,
+"Pasturo",PASTURO,IT,4556.467N,00927.217E,600.0m,3,190,320.0m,60.0m,,"SUFFICIENTE: 19/- Preferibile pasturo Nord - solo per 16 In estate non praticabile per presenza tendoni sagra- qualche ondulazione- linee elettriche basse in testata nord- 2023 MSC",,"N091E009_pasturo_1.jpg;N091E009_pasturo_2.jpg;N091E009_Screenshot_20250428_alle_105748.png"
+"PasturoNord",pasn,IT,4557.033N,00927.033E,583.0m,3,0,250.0m,,,"Buono-qualche ondulazione atterrare verso sud campo buono-linee elettriche basse in testata nord-visto personalmente2014. attenzione contadino inospitale",,
+"Pellizzano",Pelliano,IT,4618.617N,01045.867E,960.0m,3,90,300.0m,,,"BUONO att. 09/27 - MEGLIO DI MALE -AEROMODELLISMO atterrare in entrambe le direzioni dislivello all'altezza della manica a vento. Possibile anche campo piu' a nord MSC 2023",,"IMG15EE.jpg;IMGBDE9.jpg;IMG48CC.jpg;IMG84B4.jpg"
+"Pelugo",PELUGO,IT,4605.550N,01044.000E,680.0m,3,200,200.0m,,,"BUONO: INGRESSO solo DA NORD. Attenzione a non imbardare a sinistra Linee elettriche basse. Attenzione al cavo telefonico H = 3 m Prato a ovest infossato rispetto alla strada. Fondo sconnesso MSC 2023",,"N092E010_pelugo_1.jpg;N092E010_pelugo_2.jpg"
+"Piancogno",Piancgno,IT,4554.517N,01012.717E,220.0m,3,40,400.0m,,,"OTTIMO: Linea telrfonica H=4 mt in zona nord. (VEDI FOTO) Due campi vicini. Dir: 4/22.  Ingresso per recupero : alla chiesa direzione cimitero. MSC 2022",,"N091E010_piancogno_1.jpg;IMG5BAC.jpg;IMGA0D7.jpg"
+"Pianezza prealpi",PIANEZZA,IT,4507.517N,00731.317E,331.0m,2,30,450.0m,,"130.005","Circuito sinistro per la 03 e circuito destro per la 21 . Divieto di atterraggio per alianti . FONTE: ALZATE",,"IMGFC56.jpg;IMGCFD3.jpg"
+"Pianfei avio",Pianfvio,IT,4423.467N,00743.533E,430.0m,2,45,370.0m,,"130.005","costeggia la strada",,
+"Piedim",Piedim,IT,4628.483N,01304.967E,474.0m,3,250,400.0m,50.0m,,"25/07 SUFFICIENTE.Preferire Cercivento.Campo lungo ma valle stretta circuito standard non possibile. Linea elettrica parallela al campo lato NO. Probabile turbolenza e venturi.",,"""""""Copy of N092E013_IMG_9126-800.jpg"""""""
+"Pieve di Cadore-EMERGENZA",NO,IT,4626.883N,01223.783E,740.0m,3,270,150.0m,,,"EMERGENZA ATTERRARE PER 27 ENTRATA TASSATIVA A ZERO NON IMBARDARE VERSO IL LAGO, COLTIVAZIONI LATO NORD",,"N092E012_pievedicadore_1.jpg;N092E012_pievedicadore_2.jpg;N092E012_pievedicadore_3.jpg"
+"Pinerolo",PINEROLO,IT,4451.833N,00724.400E,309.0m,2,120,400.0m,,,"Buriasco- un vasto prato e la zona di atterraggio varia a seconda del taglio dell'erba- segnalata con cinesini  Regole da osservare: a 500 m dalla pista linea alta tensione a sud  Pratone 400m 12/30 FONTE: ALZATE",,
+"Pinzolo",PINZOLO,IT,4608.283N,01045.600E,710.0m,3,10,300.0m,,,"Ingresso da  Nord  verso Sud  tenere la DX toccare dopo stradina che arriva da est . SUFFICIENTE FONTE: ALZATE",,
+"Poggi Ridenti",POGGIRID,IT,4609.900N,00956.050E,300.0m,3,290,300.0m,,,"BUONO. att. per 11/29 2022 MSC",,"N092E009_POGGIRIDENTI_1.jpg;N092E009_POGGIRIDENTI_2.jpg"
+"Polcenigo",polceigo,IT,4602.183N,01230.233E,122.0m,3,250,240.0m,,,"DIFFICILE -/27 linea elettrica da passare sotto entrata bassa campo leggeremente in discesa",,
+"Porlezza",Porlezza,IT,4602.067N,00909.033E,275.0m,3,270,220.0m,50.0m,,"SUFFICENTE: Ingresso da Est verso Ovest Attenzione alle piante in testata est Alternative nei dintorni con ingresso solo da nord. (vedi foto)  2022 MSC",,"N092E009_porlezza_1.jpg;N092E009_porlezza_2.jpg;N092E009_Screenshot_20250427_alle_183827.png"
+"PortoCeresio",PORTOSIO,IT,4554.050N,00853.633E,269.0m,3,190,0.0m,,,"Da controllare personalmente FONTE: ALZATE",,
+"PORTOMAGGIORE",FE,IT,4441.367N,01145.767E,0.0m,4,140,700.0m,,,"CIRCUITO A NORD - club Veginese_CVAO_150_",,
+"Possagno",possagno,IT,4551.300N,01154.733E,208.0m,3,350,300.0m,,,"35/- MEDIO. leggera salita. ondulazioni sul campo lato ovest.linea elettrica a nord del campo. prato stabile. entrata a dx della casa",,"N091E011_Screenshot_20260218_alle_124906.png;N091E011_Screenshot_20260218_alle_125034.png"
+"POZZONOVO",PD,IT,4512.100N,01147.633E,2.0m,4,190,500.0m,,"130.005","CVAO_163_",,
+"Pravisdomini",Praviini,IT,4549.250N,01241.083E,6.0m,2,140,600.0m,,"130.005","linea elettrica bassa in testata sud. Larghezza ridotta: 20 mt. Cinesini pericolosi fissati nel terreno. Atterrare solo per 14/-- . rif. Timodeo Pezzutti 	",,
+"Predazzo",TN,IT,4617.517N,01135.367E,1000.0m,3,110,250.0m,,,"BUONO: ATTERRARE PER 11/- SOTTOVENTO A SUD DEL CAMPO ATTACCO A 0 - LINEA TELEFONICA 150m PRIMA DELLA TESTATA 11 ULTIMI 70m IN SALITA . visto 2019 leo-paolo",,"IMG6DAA.jpg;IMGFE74.jpg"
+"Primulacco",UD,IT,4608.000N,01316.700E,130.0m,4,350,310.0m,,"130.005","dir 35/- SOLO PER ALIANTI DI 15m. Circuito sempre ad EST del campo. Linee elettriche h 13 m a circa 300 mt da entrambe le testate. ",,"IMG10D7.jpg;IMG4917.jpg"
+"Prosecco aerocampo",ITSPROSEC,IT,4542.200N,01345.583E,250.0m,2,130,400.0m,,"130.005","Att solo per 130 campo in salita",,
+"Provaglio",PROVALI,IT,4537.933N,01002.300E,300.0m,3,30,300.0m,,,"BUONO: Dir: 03/21  Campo coltivato a mais -Utilizzabile solo in primavera entrare da Sud-Ovest. 2022 MSC",,"N091E010_provaglio_1.jpg;N091E010_provaglio_2.jpg"
+"Quincinetto",QUINCITO,IT,4533.500N,00749.150E,270.0m,3,330,0.0m,,,"Est svincolo autostrada FONTE: ALZATE",,
+"RACCONIGI",CN07,IT,4444.517N,00742.583E,266.0m,4,0,360.0m,,"130.005",,,"N089E007_Racconigi_0.jpg;N089E007_Racconigi_1.jpg;N089E007_racconigi_2_1.jpg"
+"RAVARINO",MO,IT,4444.750N,01105.670E,15.0m,4,30,600.0m,,,"CVAO_171_",,
+"RAVENNA",RA,IT,4421.850N,01213.500E,1.0m,5,80,1200.0m,,"123.505","PISTA ASFALTO / ERBA - OBBLIGO DI CHIAMATA RADIO - ATTIVITA_CVAO_161_",,
+"Rivoli di Osoppo",LIKH,IT,4614.150N,01304.400E,173.0m,5,200,650.0m,30.0m,"122.610","02/20 LINEE ALTA TENSIONE A SUD - sottovento DX pista 02, sottovento SX pista 20. PRENOTAZIONE 48Omt QNH Zona INDUSTRIALE",,"N092E013_rivoli3.png"
+"rivolto-PAN",LIPI,IT,4558.750N,01302.917E,49.0m,5,0,0.0m,,"139.255","al centro della classe D RIVOLTO ATZ Vietatissima SFC/2500 ft AGL",,
+"Roccapietra di Varallo Sesia",Varalsia,IT,4546.683N,00816.117E,438.0m,2,190,700.0m,,,"att. per 19/01 fianco fiume Sesia DX",,"N091E008_marcingegnoroccapietrastep3.jpg;IMGB04D.jpg"
+"romano  d'erzellino",romanlto,IT,4547.283N,01145.483E,144.0m,3,0,250.0m,,,"EMERGENZA:Attenzione in base alle culture di stagione verificare anche i campi nei dintorni evidenziati nella foto. suggerito da Bordin",,"IMG4CCE.jpg;IMGB60C.jpg;IMG5A3.jpg;IMG4D5D.jpg"
+"Rovasenda",ROVASEDA,IT,4532.667N,00816.750E,240.0m,2,120,280.0m,,,"Attivita di Aeromodellismo- Pista in erba 280m 12/30 FONTE: ALZATE",,
+"Rovetta",Rovetta,IT,4553.150N,00958.550E,600.0m,3,350,300.0m,,,"BUONO: con ingresso solo da nord- linee elettriche a sud-possibile atterraggio verso EST colture permettendo-meglio clusone subito piu a est.ATTENZIONE ZONE ARATE  2022 MSC",,"N091E009_rovetta_1.jpg;N091E009_rovetta_2.jpg"
+"S.Ambrogio",SANAMBRO,IT,4505.600N,00722.100E,358.0m,3,120,350.0m,,," FONTE: ALZATE",,
+"SAlbanoStura",CN04,IT,4429.783N,00743.383E,385.0m,4,0,480.0m,,,"Beltrutto",,"N089E007_SantAlbano_0.jpg;N089E007_SantAlbano_1.jpg;N089E007_SantAlbano_2.jpg;N089E007_SantAlbano_3.jpg"
+"salurn",salurn,IT,4613.733N,01110.350E,210.0m,3,230,700.0m,,,"BUONO: 23/05 lunghezza 700 metr. visitato SIP 20.11.2021",,"N092E011_salurn.jpg;N092E011_salurn3.png;N092E011_salurn4.png"
+"SAN FELICE SUL PANARO",MO,IT,4449.950N,01107.250E,25.0m,4,10,350.0m,,"130.005","CAMPO CORTO_CVAO_168_",,
+"san Martino in Badia",ENok,IT,4640.683N,01153.567E,1200.0m,3,270,450.0m,,,"MEDIO: in salita attacco a 0 sopra strada atterrare solo verso OVEST paralleli alla linea telefonica - campo lungo e regolare. visto 2019 leo-paolo",,"N093E011_sanmartino1.jpg;N093E011_sanmartino2.jpg;N093E011_sanmartino3.jpg"
+"San Mauro",UD,IT,4604.167N,01322.217E,110.0m,2,100,690.0m,40.0m,"121.905","10/28 ALIANTI ATTERRARE PER 11 circuito DX. Prenotazione sopra rotonda a SE del campo. linea elettrica in testata 28",,"IMGBF2C.jpg;IMGEEC5.jpg;IMG4426.jpg"
+"SAN PAOLO D'ARGON",SANPAGON,IT,4540.967N,00948.583E,240.0m,3,0,400.0m,180.0m,,"OTTIMO: 0/36 Ingresso per recupero da Via del Caradello MSC 2023",,"N091E009_Screenshot_20250427_alle_194336.png;N091E009_Screenshot_20250427_alle_194258.png"
+"SAN POSSIDONIO",MO,IT,4452.300N,01058.800E,20.0m,4,120,500.0m,,"130.005","CIRCUITO SINISTRO - ATTIVITA AEROMODELLI_CVAO_169_",,
+"San Valentino",SVALENTI,IT,4644.717N,01032.000E,1470.0m,3,0,400.0m,150.0m,,"BUONO: DIR: 0/18. Soprelevato 10 m rispetto al livello del lago. Vento prevalente da nord In leggera salita verso sud MSC 2023",,"N093E010_sanvalentino_1.jpg;N093E010_sanvalentino_3.jpg"
+"San Vigilio di M.",SanViiM.,IT,4641.567N,01156.133E,1215.0m,3,0,350.0m,60.0m,,"13/31 EMERGENZA prato lungo ma parecchio inclinato verso NE. entrare in diagonale ali parallele al terreno e rullare verso NE",,"N093E011_sanvirgilio.jpg"
+"Santa Giustina",BL,IT,4605.100N,01204.200E,290.0m,3,50,300.0m,,,"Dir: 05/- aviosuperficie con cinesini e manica a vento CVAO CV_77_ ok 2025 belluno",,"IMGC86F.jpg;IMG4923.jpg"
+"Sappada-EMERGENZA",NO,IT,4633.983N,01241.733E,1200.0m,3,50,170.0m,,,"DIFFICILE e CORTO: atterrare per 05 entrata tassativa a 0 dal ponticello in poi - in leggera salita - in alternativa zona a ovest del ponte ATTENZIONE paletti sparsi (2024) ",,"N093E012_sappada_1.jpg"
+"Sarentino",SARETINO,IT,4636.067N,01122.783E,770.0m,2,0,380.0m,,,"DIFFICILE: Pista in salita. att. solo verso nord. Solo 20m apertura. avvicinamento solo da sud. ci atterrano con un pilatus... (vedi youtube)",,
+"SARNTHEIN",SARNTHC,IT,4638.183N,01121.400E,960.0m,3,360,335.0m,,,"DIFFICILE -/36  approccio normale impossibile - in salita - alternativa migliore Bolzano 20 km e  750m piu in basso! SIP 0163_",,"N093E011_sarnthein_1.jpg;N093E011_sarnthein_2.jpg"
+"SASSO MORELLI",BO,IT,4425.950N,01143.883E,15.0m,4,10,600.0m,,,"CVAO_157_",,
+"Savoulx",SAVOULX,IT,4502.600N,00647.400E,1110.0m,3,90,250.0m,,,"Da Verificare . Su Street View non si vedono ostacoli FONTE: ALZATE",,
+"SCORTICHINO",MO,IT,4451.483N,01121.200E,10.0m,4,180,450.0m,,,"ATTERRARE DA NORD_CVAO_166_",,
+"SESTO",NO,IT,4641.633N,01221.533E,1325.0m,3,135,230.0m,,,"MEDIO: dir pref. 13/-  IN LEGGERA SALITA PER 13 . arrivare LUNGHI A 0 dopo il GROSSO SCALINO a meta' campo.  PALETTI  sparsi. MANICA A VENTO",,"N093E012_SESTO2.jpg;N093E012_SESTO.jpg"
+"SESTO IMOLESE",BO,IT,4427.800N,01147.283E,15.0m,4,130,500.0m,,,"CVAO_156_",,
+"SLUDERNO",SCHLUMIA,IT,4639.700N,01034.417E,900.0m,3,150,400.0m,,,"BUONO: Atterrare per 15/33 tra le due stradine(manica a vento), vedi foto. ATTENZIONE! Nella zona a SW ci sono molti pali per irrigazione. 2023 MSC",,"N093E010_sluderno_rizzani_1.jpg;N093E010_sluderno_rizzani_2.jpg;N093E010_sluderno_6.jpg;N093E010_Screenshot_20250428_alle_103148.png"
+"Sluderno sud",Sludesud,IT,4639.000N,01034.200E,898.0m,3,150,240.0m,24.0m,,"DIFFICILE:15/33 PALI DI IRRIGAZIONE A DX E SX LIBERO AL CENTRO 22 METRI DI SPAZIO. ALTERNATIVO A SLUDERNO",,
+"Solimbergo",PN,IT,4610.900N,01249.333E,200.0m,3,140,250.0m,20.0m,,"14/32 MEDIO: LINEA ELETTRICA IN TESTATA largh.20 mt cinesini mettallci SOLO PER ALIANTI DI 15m ok belluno 2024",,"N092E012_solimbergo_1.jpg;N092E012_solimbergo_2.jpg;N092E012_solimbergo1.jpg"
+"Somaggia",SAMOLACO,IT,4614.083N,00925.967E,190.0m,2,140,350.0m,20.0m,"130.005","OTTIMO: aviosuperficie Dir: 14/32.Due paletti con bandoliera in testata nord. Fare attenzione con alianti oltre i 18 m. Possibile presenza di paletti sul lato W della pista 2022 SMC",,"N092E009_somaggia_2.jpg;N092E009_Screenshot_20250428_alle_103416.png"
+"Sondalo",SONDALO,IT,4619.467N,01019.717E,1200.0m,3,0,250.0m,,,"Prato in salita verso nord . Atterrare solo verso nord con circuito sinistro . Da verificare FONTE: ALZATE",,"IMGB0DA.jpg;IMGA749.jpg"
+"Sovezene",ENok,IT,4612.967N,01217.817E,408.0m,3,180,180.0m,,,"MEDIO: in leggera discesa attacco a 0 dopo toccare corti campo corto usato da aeromodellisti cinesini e manica a vento - alternativa se longarone non disponibile",,"N092E012_soverzene_1.jpg;N092E012_soverzene_2.jpg;N092E012_Screenshot_20260218_alle_103818.png"
+"Stadolina",STADOINA,IT,4614.467N,01025.933E,1056.0m,3,60,300.0m,,,"SUFFICIENTE: Preferibile atterrare da est (per 26) facendo un lungo finale Impostazione del finale delicata (poco spazio) Dopo la pianta ulteriori 150 m da ciscun lato in leggera discesa. MSC 2022",,"N092E010_stradolina_1.jpg;N092E010_stradolina_2.jpg"
+"ST-LEONHARD - solo EMERGENZA",NO,IT,4648.317N,01114.500E,650.0m,3,20,300.0m,,,"DIFFICILE 02/-  attenzione per pali irrigazione ai lati del campo entrata dalla fattoria a sud! SIP 0478_",,"N093E011_san_leonardo_1.jpg;N093E011_san_leonardo_2.jpg;N093E011_san_leonardo_3.jpg"
+"Storo",Storo,IT,4549.883N,01033.533E,395.0m,3,40,400.0m,120.0m,,"BUONO: CAMPO COLTIVATO A MAIS UTILIZZARE SOLO IN PRIMAVERA. MSC 2023",,"N091E010_storo_1.jpg;N091E010_storo_2.jpg;IMGB3A7.jpg"
+"Taceno ULM",TACENO,IT,4600.800N,00922.050E,500.0m,2,315,220.0m,,,"BUONO:Aviosuperficie. Atterraggio preferenziale per 315° - Circuito sx Larghezza cinesini a 15 m. Con alianti 18/20 m tenersi decentrati  A metà del lato sud steccionata vicina ai cinesini MSC 2023",,"N092E009_taceno_1.jpg;N092E009_taceno_2.jpg"
+"Termon ULM",TERMN2,IT,4616.000N,01102.417E,680.0m,3,240,280.0m,,,"campo ULM impegnativo in salita loc. Campodenno. Circuito dx pista in salita pendenza 15% atterrare per 240. 0461-601507  segnalato da Dal Pan e Alzate",,"N092E011_Schermata20210517alle142724.jpg"
+"Tesero",Tesero,IT,4617.117N,01130.183E,891.0m,3,270,120.0m,,,"SUFFICIENTE: Aeromodelli con pista corta e paletti alla fine evitabili accostando a sinistra se lunghi. In alternativa altro parallelo a nord della pista (200 mt). Altra alternativa campo a ovest della pista con irrigatori a Nord Ovest . visto 2019 leo-paolo",,"N092E011_tesero.jpg;N092E011_Screenshot_20260218_alle_102501.png;N092E011_Screenshot_20260218_alle_102619.png"
+"Thiene",LIDH,IT,4540.500N,01129.800E,100.0m,2,170,900.0m,,"121.205","DIR 17/35 circuito alianti sinistro freq sportiva 124.550",,
+"Tonale Avio",IBSTONALE,IT,4615.867N,01035.817E,1883.0m,2,260,600.0m,,"121.655","OTTIMO: AVIOSUPERFICIE DIR: 26. EVITARE  i primi 400m parte EST in salita al 10% verso ovest. MSC 2023",,"IMGDC79.jpg;IMG4606.jpg;N092E010_tonale_1.jpg"
+"Torino Aeritalia",LIMA,IT,4505.167N,00736.217E,290.0m,5,100,1074.0m,,"119.805","Torino- Pista in asfalto 1074- 10/28 + Pista in erba 750m 10/28 FONTE: ALZATE",,
+"Tramonti di sotto",ENok,IT,4617.117N,01248.133E,372.0m,3,350,170.0m,,,"35/- MEDIO: STRADA A INIZIO DEL CAMPO attacco a 0 atterrare verso nord toccare almeno 10 mt dopo strada (fossato) - possibile anche atterraggio da Ovest a est paralleli a strada .In alternativa 350 mt att. OVST-EST",,"N092E012_tramonti_1.jpg;N092E012_tramonti_2.jpg"
+"Traverso",,IT,4604.083N,01156.567E,395.0m,3,0,0.0m,,,"lunghezza 200M in salita verso NNE. FONTE_BL",,
+"Trento",LIDT,IT,4601.267N,01107.550E,185.0m,2,0,990.0m,,"119.655","DIR 0/180 circuito SX concludere preferibilmente a fine pista per lasciarla libera. NON uscire dalla pista verso le vele laterali. pista in erba sconsigliata (Istel 2021)",,"N092E011_trento.jpg;N092E011_trento2.jpg"
+"tresenda",tresenda,IT,4610.000N,01006.133E,380.0m,3,230,250.0m,,,"BUONO: fondo buono, piano, 2 irrigatori grossi h 0,80 al finale NE, entrata x 230-50 fonte DALPAN",,"N092E010_tresenda_1.jpg"
+"Trieste Ronchi",Trieschi,IT,4549.667N,01328.517E,8.0m,5,90,2000.0m,,"130.205","dentro la ATZ vietatissimo APP 199.175 TWR 130.205",,
+"Trissino",VR,IT,4534.167N,01123.667E,150.0m,3,180,300.0m,,,"NESSUN OSTACOLO IN TESTATA SUD ATTERRARE DOPO LA STADA BIANCA CON FOSSATO",,"IMG60D6.jpg;IMGA42D.jpg"
+"Trivignano",IUDTRIVIGN,IT,4555.833N,01321.533E,78.0m,2,90,300.0m,,,,,
+"VAL CASIES ULM",GSIESSA,IT,4645.933N,01209.667E,1200.0m,3,80,400.0m,12.0m,"130.005","MEDIA ULM - 08/26 a sud della statale sul fianco sud del lungo filare di alberi ben visibile a centro valle - pista stretta - atterrato Sandro Taddio",,"N093E012_gsiessertal_1.jpg;N093E012_gsiessertal_2.jpg;N093E012_gsiessertal_3.jpg"
+"VAL VISDENDE",ENok,IT,4637.100N,01237.900E,1303.0m,3,320,300.0m,,,"32/- DIFFICILE: ATTERRARE IN DIREZIONE 32 IN LEGGERA SALITA.LUNGHEZZA 300 MT. ATTENZIONE PALETTI SPARSI AREA SENZA PALETTI 150 MT. USARE IL CAMPO A NW QUELLO A SUD DELLA STRADA VICINO ALLA CHIESETTA  E' DISSESTATO",,"N093E012_valvisdende_1.jpg;N093E012_valvisdende_2.jpg;N093E012_valvisdende_3.jpg"
+"Valbrembo",LILV,IT,4543.233N,00935.617E,230.0m,5,20,700.0m,,"122.605","Atterrare da nord con circuito sinistro su pista in erba",,
+"VALLE GAFFARO",FE,IT,4450.500N,01213.867E,1.0m,4,160,900.0m,,,"_CVAO_149_",,
+"valpassiria_da_verificare-DA VERIFICARE",NO,IT,4645.733N,01112.633E,539.0m,3,0,0.0m,,,"sembra grande, paletti su street view, anche a est del torrente pero' visibili tralicci alta tensione",,
+"Valsusa Vaie",VALSUSA,IT,4506.750N,00717.233E,375.0m,2,90,350.0m,,"130.005","Attenzione ai cavi dell'alta tensione che circondano la pista . Atterrare verso ovest . Fonte www.vaievola.it FONTE: ALZATE",,"IMG67CE.jpg;IMGB69B.jpg"
+"VARALLO",VARALLO,IT,4446.683N,00816.133E,180.0m,4,190,450.0m,20.0m,,"OTTIMO: Aviosuperficie Preferenziale atterraggio per 190° circuito destro MSC 2023",,
+"Velmaio",Velmaio,IT,4550.217N,00851.967E,440.0m,3,0,420.0m,,,"SCONSIGLIATO. ultimo campo a E di Varese, 8 km da ACAO. circuito DX,  atterrare da N. toccare prima della pista aeromodelli",,
+"Venegono",VENEGONO,IT,4544.483N,00853.200E,319.0m,5,180,1410.0m,,"128.555","LILN FONTE: ALZATE",,
+"Vergiate",LILG,IT,4542.750N,00842.083E,262.0m,5,160,1300.0m,,"119.780","LILG  FONTE: ALZATE",,
+"VERONA BOSCOMANTCO",VERONA LIPN,IT,4528.383N,01055.617E,88.0m,5,80,1010.0m,,"125.255","MANTENERSI A NORD DELLA PISTA CONTATTARE VIA RADIO PER PISTA IN USO E DARe 1min AL SOTTOVENTO. FONTE SALVADORI",,"IMGFD35.jpg;IMG2030.jpg"
+"Versciaco",VIERSCB,IT,4643.683N,01218.333E,1150.0m,3,90,450.0m,,,"BUONO: 09/27 a sud della statale linea elettrica parallela a fianco della statale - paletti area EST - diversi campi in zona",,"N093E012_versciaco_3.jpg;N093E012_versciaco_2.jpg;N093E012_versciaco_1.jpg"
+"Vervo ULM in salita",Vervoita,IT,4618.833N,01106.717E,900.0m,3,360,280.0m,,,"EMERGENZA; campo in SALITA di  montagna visto sip 14.3.2021",,
+"Vezza d'Oglio",Vezzalio,IT,4614.267N,01024.350E,1015.0m,3,270,300.0m,,,"SUFFICIENTE:Atterrare per 27 con circuito DX Molti paletti sparsi nel campo. SECONDO DALPAN ATT PER 09 IN LEGGERA SALITA al 2%  MSC 2023",,"IMGC6E.jpg;IMG41E1.jpg;N092E010_vezza_1.jpg;N092E010_vezzo_2.jpg"
+"VFuoco",VFuoco,IT,4607.883N,01204.917E,425.0m,3,210,300.0m,,,"ATT PER 210/- lunghezza 300M. atterraggio elicotteri. Att. piazzola a fine pista. ok belluno 2024",,"IMGE3B6.jpg"
+"Vicenza",VI,IT,4534.367N,01131.783E,40.0m,2,0,1500.0m,,"134.005","CVAO_99_",,
+"vidor",vidorNew,IT,4551.383N,01203.900E,143.0m,3,0,300.0m,,,"0/- DA VERIFICARE colture Scegliere in base alla coltivazione. ok belluno 2024",,"N091E012_vidor1.jpg;N091E012_vidor2.jpg"
+"VIGARANO",FE,IT,4450.617N,01129.833E,10.0m,4,170,450.0m,,"130.005","CIRCUITO A W - ATTENZIONE FOSSATI BORDO PISTA_CVAO_165_",,
+"villa paiera",villaera,IT,4600.917N,01157.833E,236.0m,3,140,350.0m,,,"14/- BUONO. ATTENZIONE ai lampion alti 7m in testata distanti tra loro 40mt. Linea ELETTRICA ovest (vedi foto). ok 2024 belluno",,"N092E011_villapaiera_1.jpg;N092E011_villapaiera_2.jpg;N092E011_villapaiera_3.jpg"
+"VILLAFRANCA",FC,IT,4417.467N,01201.517E,10.0m,4,120,800.0m,,"131.005","NON SORVOLARE PAESE - CIRCUITO DESTRO 120 - CIRCUITO SINISTRO 300_CVAO_160_",,
+"Vipiteno",BZ,IT,4653.167N,01126.617E,950.0m,2,130,500.0m,,"122.605","AERPORTO MILITARE CONSENTITI SOLO ATTERRAGGI DI EMERGENZA/SICUREZZA DISPONIBILE VERRICELLO",,"IMG659D.jpg;IMGEFE2.jpg;IMGFA20.jpg;N093E011_Screenshot_20260218_alle_101751.png"
+"vittorio veneto EST",vittoEST,IT,4558.700N,01219.450E,112.0m,3,140,400.0m,80.0m,,"14/32 VERIFICARE COLTIVAZIONI! prima meta campo a prato seconda meta coltivata. verificare se praticabile dopo aprile. Linea elettrica 8 mt verso SE . 2026 ok elio",,"N091E012_Vittorioest01800.jpg"
+"Vittorio Veneto Sud (ex mil)",vitmil,IT,4557.000N,01219.517E,100.0m,3,140,400.0m,,,"14/32 lampioni h7 mt in testata SUD - Campo chiuso recintato chiamare Comune Vitt. V. EX-mi. ok belluno 2024l",,"N091E012_sangiacomo_1.jpg;N091E012_sangiacomo_2.jpg;N091E012_Screenshot_20260218_alle_162206.png"
+"Vittorio Veneto SUD-EST (cappella maggiore)",cappeore,IT,4558.333N,01221.717E,113.0m,3,230,240.0m,,,"-23 MEDIO atterrare da est, prato stabile",,"N091E012_2.jpg"
+"ZANDOBBIO",ZANDOBIO,IT,4540.750N,00952.250E,272.0m,3,90,250.0m,150.0m,,"BUONO: Consigliato atterraggio da Est verso Ovest Finale a sud della casa Toccare subito dopo il fosso MSC 2023",,"N091E009_Screenshot_20250427_alle_191920.png"
+"AJDOVSCINA",LJAJ,SI,4553.217N,01353.500E,116.0m,2,260,1000.0m,60.0m,"123.505","26/08 prenotazione senso orario a Nord della pista sul paesino a N con campanile. Chiamare ""ZONA"" quando si fa la prenotazione. Atterrare pref. per 26 corti Alianti: usare la meta nord della pista ",,"IMG7901.jpg;IMGCB17.jpg;IMG553D.jpg"
+"Bovec",LJBO,SI,4619.550N,01333.283E,434.0m,2,70,950.0m,,"123.505","chiamare torre ATTENZIONE possibili lanci para leggera salita verso NE atterrare per 07",,"IMGAF43.jpg;IMGE1D8.jpg"
+"Celje Gld",LJCL,SI,4614.733N,01513.383E,244.0m,2,110,890.0m,,"128.805","11/29",,
+"Cepovan",SI,SI,4602.117N,01347.000E,570.0m,3,20,300.0m,,,"DIFFICILE: ATTERRARE SOLO IN DIREZIONE 02 PENDENZA A SALIRE VERSO NORD SOTTOVENTO DX PER 20",,"IMG1B21.jpg;IMG48D6.jpg;IMG7543.jpg;IMGA1FF.jpg"
+"CERKLJE",CERKLJ LJCE,SI,4553.783N,01532.000E,153.0m,2,90,2400.0m,,"      ","Mil",,
+"CERNICA ULM",CERNICA,SI,4546.667N,01423.283E,551.0m,4,120,220.0m,,,"PICCOLA AVIOSUPERFICIE ULM",,
+"crnotice",crnotice,SI,4533.433N,01354.750E,445.0m,2,290,400.0m,,,"aviosuperfice segnalata da marino (ULM triestino) atterrabile per 29 o 11",,
+"Divaca",SI,SI,4541.133N,01359.317E,430.0m,2,120,800.0m,,"123.505","pista12/30 in erba per alianti 13/31 in asfalto",,"IMG57C7.jpg;IMG7D71.jpg;N091E013_divaca.jpg"
+"DOLENJA VAS - DA CONTROLLARE",NO,SI,4612.583N,01413.433E,420.0m,3,310,250.0m,,,"MEDIO: DA VISITARE",,
+"Godz_Martuljek",ENok,SI,4628.833N,01351.483E,730.0m,3,270,220.0m,,,"MEDIO:220 metri ATTERRARE PER 27 DOPO LA RECINZIONE CHE TAGLIA IL CAMPO. alternative piu' a ovest (vedi foto) ultima visita 2017",,"N092E013_gozd_1.jpg;N092E013_gozd_2.jpg;N092E013_gozd_3.jpg"
+"GORICA NAD MS ULM",GORICA,SI,4642.033N,01608.683E,172.0m,2,10,300.0m,,"      ",,,
+"IMENO",IMENO,SI,4607.633N,01536.317E,189.0m,2,10,610.0m,,"123.505",,,
+"Jezersko",SI,SI,4624.417N,01430.483E,880.0m,3,30,300.0m,,,"MEDIO 300 metri ATTERRARE SOLO PER 01 - difficile da riconoscere dall'aria SIP 0317",,"N092E014_jezersko_2.jpg;N092E014_jezersko_3.jpg"
+"Jurisce",ALE_jur,SI,4539.767N,01417.900E,795.0m,3,280,200.0m,,,"MEDIO: attenzione agli avvallamenti e stradina a meta' prato  - visto nel 2015",,
+"KAMIK",KAMIK,SI,4611.717N,01435.017E,347.0m,2,110,425.0m,,"123.505","dir. 11/29",,
+"Kobarid",ENok,SI,4614.783N,01332.450E,251.0m,3,80,300.0m,,,"BUONO: DIR 08/26 CAMPO PARALLELO ALLA STRADA FOSSO IN TESTATA 08 TERRENO CON DIFFICOLTA' DI DRENAGGIO ultima visita 2017",,"N092E013_kobarid_2.jpg;N092E013_kobarid_1.jpg;N092E013_kobarid_3.jpg;N092E013_kobarid_4.jpg"
+"Kranskagora",ENok,SI,4629.333N,01346.733E,830.0m,3,90,300.0m,,,"DIFFICILE:Attenzione a paletti ostacoli fossati e recinzioni - per 09  campo lato SUD (paese) - paralleli alla linea elettrica - campo un po stretto - manica a vento  preferibile RATECE ultima visita 2017",,"N092E013_kranskagora_1.jpg;N092E013_kranskagora_2.jpg;N092E013_kranskagora_4.jpg"
+"LENDAVA ULM",LENDAV,SI,4636.250N,01626.400E,161.0m,2,150,480.0m,,"      ",,,
+"Lesce-Bled",LJBL,SI,4621.483N,01410.400E,505.0m,2,130,600.0m,,"123.505","Gliders FRQ:124.950",,"IMGAF5F.jpg;IMGDB6F.jpg;IMGA7B.jpg"
+"LIBELICE ULM",LIBELI,SI,4637.417N,01457.317E,390.0m,4,40,330.0m,,"      ","piccola aviosuperfice ULM",,
+"LJUBLJANA",LJLJ,SI,4613.467N,01427.367E,370.0m,5,130,3300.0m,,"118.005","spazio aereo controllato APPROACH  135.280 TOWER 118.005",,
+"LOCE AD",LOCE A,SI,4618.450N,01529.150E,286.0m,2,0,0.0m,,"      ",,,
+"LOGARSKA",LOGARSB,SI,4625.000N,01438.500E,730.0m,3,20,300.0m,,,"MEDIO 02/20  Valle stretta - circuito normale non possibile SIP 0356_",,"N092E014_logarska_1.jpg;N092E014_logarska_2.jpg"
+"logatec",logatec,SI,4555.967N,01413.900E,466.0m,3,10,800.0m,,,"MEDIO: segnalato nel sito web di aidussina , DA VEDERE",,"N091E014_logatec.jpg"
+"Maribor",SI,SI,4628.800N,01541.167E,267.0m,2,150,2500.0m,,"119.205","15/33 PRESENTE ANCHE PISTA IN ASFALTO TOWER 119.205",,"IMGCF2A.jpg;IMG1484.jpg"
+"Mojstrana",Mojstana,SI,4627.950N,01355.250E,660.0m,3,300,300.0m,,,"MEDIO: atterrare solo per 30/- dopo la stradina nella ultima parte del campo - dosso al centro del campo",,"N092E013_mojstrana_1.jpg;N092E013_mojstrana_2.jpg;N092E013_mojstrana_3.jpg"
+"MURSKA SOBOTA",MURSKA LJMS,SI,4637.900N,01610.800E,185.0m,2,90,1200.0m,,"123.505",,,
+"Novo Mesto Letal",LJNM,SI,4548.617N,01506.767E,175.0m,2,50,400.0m,,"123.505","dir 05/23 AFIS info",,
+"Pivka",ALE_piv,SI,4540.500N,01412.500E,550.0m,3,300,300.0m,,,"BUONO: atterrabile per 12/30 paralleli alla strada a SE del paese - visto nel 2015",,"N091E014_pivka.jpg"
+"podnanos",podnanos,SI,4548.433N,01357.867E,146.0m,3,170,500.0m,,,"BUONO, due campi paralleli alla statale, da 250 e 500. ingressi a 0",,"N091E013_Podonanos_A_NordOvest.jpg"
+"Podpec",SI,SI,4558.467N,01425.833E,287.0m,2,80,550.0m,,"123.505","08/26 a sud ovest di Lubiana ",,"IMG2279.jpg;IMG6592.jpg"
+"PORTOROZ",PORTOR LJPZ,SI,4528.400N,01336.900E,3.0m,5,150,1200.0m,,"129.880",,,
+"Postojna",LIPO,SI,4545.200N,01411.700E,525.0m,2,20,750.0m,,"123.505","CVA0 100",,"N091E014_postumia.jpg"
+"Ratece",ENok,SI,4629.533N,01343.417E,870.0m,3,180,300.0m,,,"MEDIO: 300 metri in salita 3-4% atterrare solo per 190 ingresso a 0: qualche ondulazione da EVITARE.  ultima visita 2017",,"N092E013_ratece.jpg;N092E013_ratece2.jpg;N092E013_ratece3.jpg"
+"SENTVID",SENTVI,SI,4556.600N,01451.067E,310.0m,2,140,560.0m,,"123.505","dir 14/32",,
+"Slovenj Gradec",LJSG,SI,4628.317N,01507.183E,501.0m,5,140,1200.0m,,"123.505","DIR 14/32 AFIS 123.500 A SUD OVEST DI SLOVENJ GRADEC Caution da AIP: advised in a north wind due to wind effects with nearby trees",,"IMG4287.jpg"
+"stara fuzina",ENok,SI,4617.367N,01354.017E,542.0m,3,90,250.0m,,,"dir 09/27 a est del lago",,"N092E013_stara_1.jpg;N092E013_stara_2.jpg;N092E013_stara_3.jpg;N092E013_stara_4.jpg;N092E013_Screenshot_20260218_alle_103722.png"
+"TOLMIN-OVEST",ENok,SI,4611.050N,01343.167E,157.0m,3,150,290.0m,,,"MEDIO: PREFERIRE VOLARJE. ATTENZIONE POSSIBILI PALETTI DI RECINZIONE MOBILI! - ATTERRABILE SOLO PER 150 CON ATTACCO QUASI A 0 ultima visita 2017",,"N092E013_tolmin_2.jpg;N092E013_tolmin_1.jpg"
+"ULA NOVI LAZI",ULANOAZI,SI,4534.283N,01451.433E,539.0m,2,151,300.0m,,"123.505","15/33 INFO 123.500",,
+"Velenje airport",LJVE,SI,4623.850N,01502.717E,391.0m,5,150,714.0m,,"122.105","15/33 AFIS 122.100",,
+"Vipava",Modelava,SI,4549.883N,01356.983E,108.0m,3,180,300.0m,,,"dir 18/36 pista modellistO - fonte: sito web aidussina",,"N091E013_VIPAVA_1.jpg;N091E013_Vipava_B_NordOvest.jpg;N091E013_Vipava.png"
+"VOLARJE",ENok,SI,4612.283N,01340.517E,174.0m,3,270,330.0m,,,"MEDIO: ATT PER 27/-TRA LA STATALE E IL FIUME - LEGGERE ONDULAZIONI NELLA PARTE NORD OVEST - ATTERRARE VERSO NO - LEGGERA SALITA - ENTRATA A 0 TRA LA STRADA E UN RUDERE PALETTI BASSI IN TESTATA ultima visita 2017",,"N092E013_volarje2.jpg;N092E013_volarje1.jpg;N092E013_volarie3.jpg;N092E013_volarie4.jpg"
+"Zadlog",Zadlog,SI,4556.600N,01400.450E,720.0m,3,1,300.0m,,,"Prato a prevalente sviluppo Nord-Sud, senza pendenze prevalenti, maggiormente ondulato nella parte Sud. Pali telefonici (7-8m circa) sul bordo Est e nell'ingresso da Sud (lungo la strada), paletti di recinzione sul bordo Sud. Zona boschiva sul bordo Nord. Scoperto da Evelino",,"N091E014_Zadlog1.JPG;N091E014_Zadlog_vista_verso_Sud.jpeg;N091E014_Zadlog_vista_verso_Nord.jpeg"
+"ZGORNJA ULM",ZGORNJ,SI,4615.500N,01535.000E,255.0m,2,0,300.0m,,"      ",,,
+"ziri",ziri,SI,4602.350N,01406.533E,478.0m,3,160,300.0m,,,"discreto: dir SOLO 16/- ENTRARE SOLO VERSO SUD! ALTA TENSIONE E CAVI A SUD NON ATTRAVERSARE LA VALLE A SUD! (VEDI FOTO) fonte sito web aidussina",,"N092E014_ZIRI_1.jpg;N092E014_ZIRI_2.jpg"
+-----Related Tasks-----
