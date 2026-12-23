@@ -33,9 +33,3 @@ uri=https://download.xcsoar.org/beta/map/ALPS_Test.xcm
 type=map
 description=Prova mappa
 update=2026-09-01
-
-name=LANDING_072026.cup
-uri=https://www.dropbox.com/scl/fi/mtp9ju0ioks0ys6a0wce7/LANDING_072026.cup?rlkey=73qeu10nt3z4yccrrw1uxq2ti&dl=0
-type=waypoint
-description=File CVAO
-update=2026-07-20
