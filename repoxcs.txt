@@ -4,12 +4,6 @@ type=waypoint
 description=piloni coppa ferrara 2026 vers. 2
 update=2026-06-17
 
-name=ALPS_Test.xcm
-uri=https://download.xcsoar.org/beta/map/ALPS_Test.xcm
-type=map
-description=Prova mappa
-update=2026-09-01
-
 name=Points_2025oints.cup
 uri=https://www.dropbox.com/scl/fi/j73q2ytmuvhxrlhkhgfb0/Points_2025.cup?rlkey=f6mpxc1nsxug65z7kv6mjp5b7&st=07wup9ir&dl=0
 type=waypoint
@@ -34,4 +28,8 @@ type=waypoint
 description=File CVAO
 update=2026-07-20
 
-
+name=ALPS_Test.xcm
+uri=https://download.xcsoar.org/beta/map/ALPS_Test.xcm
+type=map
+description=Prova mappa
+update=2026-09-01
