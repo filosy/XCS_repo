@@ -23,7 +23,7 @@ description=File ghetti 2026
 update=2026-08-10
 
 name=LANDING_072026.cup
-uri=https://www.dropbox.com/scl/fi/mtp9ju0ioks0ys6a0wce7/LANDING_072026.cup?rlkey=73qeu10nt3z4yccrrw1uxq2ti&dl=0
+uri=https://raw.githubusercontent.com/filosy/XCS_repo/refs/heads/main/LANDING_20.7.2026.cup
 type=waypoint
 description=File CVAO
 update=2026-07-20
