@@ -33,3 +33,10 @@ uri=https://download.xcsoar.org/beta/map/ALPS_Test.xcm
 type=map
 description=Prova mappa
 update=2026-09-01
+
+
+name=Test.cup
+uri=https://xc-connect.com/s/5zCBZ7GsGL
+type=waypoint
+description=File di test da xc
+update=2026-12-24
