@@ -29,3 +29,12 @@ mode=default.Traffic Display1.Traffic Display2.Traffic
 type=key
 data=DOWN
 event=Traffic zoom out
+
+
+mode=RemoteStick
+type=key
+data=0
+event=Status all
+event=Mode default
+label=Info
+location=33
