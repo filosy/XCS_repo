@@ -1,0 +1,97 @@
+**CHECK LIST**
+
+
+[Pre-Flight]
+Controlli esterni
+Dolly rimosso
+PTot e TE inseriti
+
+
+
+[Takeoff]
+Capellino
+Occhiali da sole
+Cinture strette e allacciate
+Strunenti:
+Anemometro a zero
+Altimetro regolato
+Variometro a zero
+Bussola corretta
+Radio accesa ed in frequenza
+
+[Comandi]
+Cappottina chiusa e bloccata
+Trim regolato decollo
+Diruttori estesi e bloccati
+Piede destro fine corsa e mantenuto
+Barra avanti fine corsa e rotazione senso orario
+Piede sinistro fine corsa e mantenuto
+Barra avanti fine corsa e rotazione senso antiorario
+Centralizzare piede e barra
+
+[Controlli esterni]
+Cavo teso
+Flaps traino abbassati
+Comunicare al traino di essere pronti al decollo *³ ed eventuale carico d’acqua
+Manica a vento*⁴
+Postura
+Mano sinistra appoggiata sulla coscia sinistra al fine di intervenire prontamente sui diruttori o
+leva di sgancio in caso di necessità
+la capottina può essere considerata di check dopo i “Comandi” e prima dei “Controlli esterni”
+nel periodo estivo
+i diruttori potranno non essere bloccati nel caso di utilizzo anche di freno per tendere il cavo o di
+estrazione in corsa di decollo per agevolare il sostentamento delle ali, se cariche di acqua.
+Bloccare con la tensione del cavo se utilizzati anche da freno.
+
+
+[Pre-boarding - ABCD]
+# Airframe Check
+
+- [ ] **A** - Airframe
+- [ ] **B** - Ballast
+- [ ] **C** - Controls
+- [ ] **D** - Dollies removed
+
+[Post-boarding - CHAOTIC]
+# Cockpit Check
+
+- [ ] **C** - Control access
+- [ ] **H** - Harness secure
+- [ ] **A** - Airbrakes and flaps
+- [ ] **O** - Outside clear, Options set
+- [ ] **T** - Trim
+- [ ] **I** - Instruments
+- [ ] **C** - Canopy locked
+
+**XCSoar Setup**
+- [ ] [Flight Setup](xcsoar://dialog/flight) - Weight & ballast
+- [ ] [Wind](xcsoar://dialog/wind) - Set initial wind
+
+[Outlanding - SSSSSW]
+# Field Selection
+
+- [ ] **S** - Size and shape adequate
+- [ ] **S** - Slope acceptable
+- [ ] **S** - Surface suitable
+- [ ] **S** - Surroundings clear
+- [ ] **S** - Stock/animals
+- [ ] **W** - Wind direction
+
+[Pre-landing - FUST]
+# Approach Check
+
+- [ ] **F** - Flaps set
+- [ ] **U** - Undercarriage down
+- [ ] **S** - Speed appropriate
+- [ ] **T** - Trim set
+
+[Emergency]
+# Emergency Contacts
+
+- [Call Club](tel:+1234567890)
+- [Send Position](sms:+1234567890?body=Need%20assistance)
+- [Location](geo:47.5,8.5)
+
+[References]
+- [XCSoar Manual](https://xcsoar.org/discover/manual.html)
+- [Weather](https://www.windy.com)
