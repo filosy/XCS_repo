@@ -42,7 +42,7 @@ description=File di test da xc
 update=2026-12-24
 
 name=xcsoar-checklist.txt
-uri=https://xc-connect.com/s/RFK1AR72FI
+uri=https://raw.githubusercontent.com/filosy/XCS_repo/refs/heads/main/xcsoar-checklist.txt
 type=checklist
 update=2026-12-24
 
