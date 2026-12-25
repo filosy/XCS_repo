@@ -45,3 +45,8 @@ name=xcsoar-checklist.txt
 uri=https://xc-connect.com/s/RFK1AR72FI
 type=checklist
 update=2026-12-24
+
+name=xcsoar-checklist-example-folken.xcc
+uri=https://xc-connect.com/s/tDb1R5t4Wc
+type=checklist
+update=2026-12-25
